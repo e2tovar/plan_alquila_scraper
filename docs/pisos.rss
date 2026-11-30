@@ -5,7 +5,7 @@
 		<link>https://s-nt-s.github.io/plan-alquila-sia/pisos.rss</link>
 		<description>Lista de pisos del Plan Alquila y el Plan Sia</description>
 		<language>es-ES</language>
-		<lastBuildDate>Fri, 27 Nov 2026 23:52:16 GMT</lastBuildDate>
+		<lastBuildDate>Mon, 30 Nov 2026 17:35:46 GMT</lastBuildDate>
 		<generator>rfeed v1.1.1</generator>
 		<docs>https://github.com/svpino/rfeed/blob/master/README.md</docs>
 		<item>
@@ -79,6 +79,14 @@
 			<pubDate>Mon, 01 Sep 2025 00:00:00 GMT</pubDate>
 			<category>Usera</category>
 			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/sia/32429?2025-09-01</guid>
+		</item>
+		<item>
+			<title>1100€ Fuencarral-El Pardo</title>
+			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/204314</link>
+			<description>C/ Puentedeume, 7,&lt;br/&gt;4º con ascensor,&lt;br/&gt;41m², 2 🛏,&lt;br/&gt;1 🛀, 1 📷.&lt;br/&gt;alq/204314</description>
+			<pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+			<category>Fuencarral-El Pardo</category>
+			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/204314?2026-11-27</guid>
 		</item>
 		<item>
 			<title>2500€ Arganzuela</title>
@@ -281,14 +289,6 @@
 			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/275023?2026-11-12</guid>
 		</item>
 		<item>
-			<title>990€ Usera</title>
-			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/275147</link>
-			<description>C/ Mezquita, 30,&lt;br/&gt;Bajo con ascensor,&lt;br/&gt;36m², 2 🛏,&lt;br/&gt;1 🛀, 1 📷.&lt;br/&gt;alq/275147</description>
-			<pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-			<category>Usera</category>
-			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/275147?2026-11-12</guid>
-		</item>
-		<item>
 			<title>1250€ Getafe</title>
 			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/275707</link>
 			<description>C/ Colodra, 5,&lt;br/&gt;1º con ascensor,&lt;br/&gt;85m², 3 🛏,&lt;br/&gt;2 🛀, 3 📷.&lt;br/&gt;alq/275707</description>
@@ -299,10 +299,10 @@
 		<item>
 			<title>1368€ Torrejón de Ardoz</title>
 			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/276844</link>
-			<description>C/ Mariano Benlliure, 1,&lt;br/&gt;1º con ascensor,&lt;br/&gt;82m², 2 🛏,&lt;br/&gt;2 🛀, 0 📷.&lt;br/&gt;alq/276844</description>
-			<pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+			<description>C/ Mariano Benlliure, 1,&lt;br/&gt;1º con ascensor,&lt;br/&gt;82m², 2 🛏,&lt;br/&gt;2 🛀, 1 📷.&lt;br/&gt;alq/276844</description>
+			<pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
 			<category>Torrejón de Ardoz</category>
-			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/276844?2026-11-27</guid>
+			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/276844?2026-11-30</guid>
 		</item>
 		<item>
 			<title>1450€ Barajas</title>
@@ -407,14 +407,6 @@
 			<pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
 			<category>Latina</category>
 			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277420?2026-11-10</guid>
-		</item>
-		<item>
-			<title>1100€ Vicálvaro</title>
-			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277423</link>
-			<description>C/ San Cipriano, 51,&lt;br/&gt;2º sin ascensor,&lt;br/&gt;59m², 2 🛏,&lt;br/&gt;1 🛀, 1 📷.&lt;br/&gt;alq/277423</description>
-			<pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-			<category>Vicálvaro</category>
-			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277423?2026-11-19</guid>
 		</item>
 		<item>
 			<title>2450€ Chamberí</title>
@@ -617,22 +609,6 @@
 			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277583?2026-10-28</guid>
 		</item>
 		<item>
-			<title>1000€ Carabanchel</title>
-			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277585</link>
-			<description>C/ Oca, 81,&lt;br/&gt;2º con ascensor,&lt;br/&gt;69m², 3 🛏,&lt;br/&gt;1 🛀, 1 📷.&lt;br/&gt;alq/277585</description>
-			<pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
-			<category>Carabanchel</category>
-			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277585?2026-10-28</guid>
-		</item>
-		<item>
-			<title>1100€ Collado Villalba</title>
-			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277588</link>
-			<description>C/ Trece Rosas, 6,&lt;br/&gt;1º con ascensor,&lt;br/&gt;82m², 2 🛏,&lt;br/&gt;2 🛀, 1 📷.&lt;br/&gt;alq/277588</description>
-			<pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-			<category>Collado Villalba</category>
-			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277588?2026-11-10</guid>
-		</item>
-		<item>
 			<title>1800€ Tetuán</title>
 			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277592</link>
 			<description>C/ Bravo Murillo, 125,&lt;br/&gt;6º con ascensor,&lt;br/&gt;85m², 2 🛏,&lt;br/&gt;1 🛀, 1 📷.&lt;br/&gt;alq/277592</description>
@@ -647,14 +623,6 @@
 			<pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
 			<category>Carabanchel</category>
 			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277596?2026-11-06</guid>
-		</item>
-		<item>
-			<title>1000€ Carabanchel</title>
-			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277597</link>
-			<description>C/ Federico Grases, 42,&lt;br/&gt;Bajo sin ascensor,&lt;br/&gt;42m², 2 🛏,&lt;br/&gt;1 🛀, 1 📷.&lt;br/&gt;alq/277597</description>
-			<pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-			<category>Carabanchel</category>
-			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277597?2026-11-10</guid>
 		</item>
 		<item>
 			<title>1400€ Villaverde</title>
@@ -737,14 +705,6 @@
 			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277619?2026-11-12</guid>
 		</item>
 		<item>
-			<title>975€ Salamanca</title>
-			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277622</link>
-			<description>C/ Béjar, 26,&lt;br/&gt;1º sin ascensor,&lt;br/&gt;36m², 2 🛏,&lt;br/&gt;2 🛀, 1 📷.&lt;br/&gt;alq/277622</description>
-			<pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-			<category>Salamanca</category>
-			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277622?2026-11-12</guid>
-		</item>
-		<item>
 			<title>1400€ Carabanchel</title>
 			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277625</link>
 			<description>C/ Vía Lusitana, 25,&lt;br/&gt;9º con ascensor,&lt;br/&gt;91m², 3 🛏,&lt;br/&gt;2 🛀, 1 📷.&lt;br/&gt;alq/277625</description>
@@ -759,14 +719,6 @@
 			<pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
 			<category>Pedrezuela</category>
 			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277632?2026-11-18</guid>
-		</item>
-		<item>
-			<title>1000€ Villa de Vallecas</title>
-			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277635</link>
-			<description>C/ Felipe Álvarez, 38,&lt;br/&gt;1º sin ascensor,&lt;br/&gt;70m², 2 🛏,&lt;br/&gt;1 🛀, 1 📷.&lt;br/&gt;alq/277635</description>
-			<pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-			<category>Villa de Vallecas</category>
-			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277635?2026-11-19</guid>
 		</item>
 		<item>
 			<title>1800€ Latina</title>
@@ -945,20 +897,12 @@
 			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277673?2026-11-27</guid>
 		</item>
 		<item>
-			<title>835€ San Sebastián de los Reyes</title>
-			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277676</link>
-			<description>C/ Cristo de los Remedios, 24,&lt;br/&gt;5º sin ascensor,&lt;br/&gt;58m², 2 🛏,&lt;br/&gt;1 🛀, 1 📷.&lt;br/&gt;alq/277676</description>
-			<pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-			<category>San Sebastián de los Reyes</category>
-			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277676?2026-11-27</guid>
-		</item>
-		<item>
 			<title>950€ Getafe</title>
 			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277677</link>
-			<description>C/ Castilla, 3,&lt;br/&gt;4º con ascensor,&lt;br/&gt;48m², 2 🛏,&lt;br/&gt;1 🛀, 0 📷.&lt;br/&gt;alq/277677</description>
-			<pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+			<description>C/ Castilla, 3,&lt;br/&gt;4º con ascensor,&lt;br/&gt;48m², 2 🛏,&lt;br/&gt;1 🛀, 1 📷.&lt;br/&gt;alq/277677</description>
+			<pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
 			<category>Getafe</category>
-			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277677?2026-11-27</guid>
+			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277677?2026-11-30</guid>
 		</item>
 	</channel>
 </rss>

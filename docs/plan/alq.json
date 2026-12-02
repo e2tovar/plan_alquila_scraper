@@ -183,6 +183,33 @@
     ]
   },
   {
+    "id": 236133,
+    "publicado": "2026-12-01",
+    "direccion": "Calle Jaime el Conquistador, 38",
+    "municipio": "Madrid",
+    "distrito": "Arganzuela",
+    "planta": 1,
+    "precio": 1200,
+    "metros": 50,
+    "dormitorios": 2,
+    "aseos": 1,
+    "cee": "E",
+    "mascotas": false,
+    "amueblada": true,
+    "ascensor": true,
+    "calefacion": true,
+    "garaje": false,
+    "adaptada": false,
+    "piscina": false,
+    "porteria": false,
+    "trastero": false,
+    "imgs": [
+      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!Gpn600pooolAUPIkwey3Ui2lFFqKVVoLG02R23EyYnZnMzCYrxaKCFvSg-HETFPSi1Kt!hKCHguBFUC8i4gdeBE!ObjZNWtzTsPM-7zy!533XvkMx1lC-WG3hDkYcixAtNFqU2Nm7b88!njJHeQEgUQBQNBr2DKoqUnKKxZvD-uq7R39!FGCkDsUO5jF11RZ2sQiH1GspGjrdwVBhjpiwVKPYMm6Qn16LeStfXH!97X1l9XkBRqswirmVFsqZGy914!lOFFI9W4UiFqQp27ACY1UoB2aeGqKZIkyKXjcLpSHhktVMhE63gwW9-0yaqM0cef!S5yfP!lxbnXEcfp9Dw9SA90wcNai-ufZwevzBx9t5KIVXJm2606VTU!mxtLjPvTAndYiwwqRJUXT5EibUoA6jXZQeObUGUY7mpINL7Iku1vQcDk9T25TByURpaoyjcqGn38iEm4CGA6mXJJVtrWtX94!X73z6lZpys9yoG3R6euPW0u!6-vHMtnN3iMgImVj8r5sfKf5hcWVm4sL9n-nLKeBk14NjR5YbsSE4kLrGHIoI8Nm4wZn7gytuE5DCbsA1ZqS-ArB1qfJpvFyvffk6vXyqv1QFC3uzjJlEC7FVsXWFFEd2OPreQiqVOOd5CkOBViXBdiitAmzzYYxIHkfCh1HOBHWLpbBtpiTbs11uuFjvWfA9Q0msqccE4XFAvU4OpvpgnkNu93HNBq!JJieoywIlTRvx7iTsJs64pb0bm6h!Ec8kUQ__",
+      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!Gpn600pqIolAUPIkwey3Ui2lFFqKVVoLG02R23EyYnZnMzCYrxaKCFvSg-HETFPSi1Kt!hKCHguBFUC8i4gdeBE!ObjZNWtzTsPM-7zy!533XvkMx1lC-WG3hDkYcixAtNFqU2Nm7b88!njJHeQEgUQBQNBr2DKoqUnKKxZvD-uq7R39!FGCkDsUO5jF11RZ2sQiH1GspGjrdwVBhjpiwVKPYMm6Qn16LeStfXH!97X1l9XkBRqswirmVFsqZGy914!lOFFI9W4UiFqQp27ACY1UoB2aeGqKZIkyKXjcLpSHhktVMhE63gwW9-0yaqM0cef!S5yfP!lxbnXEcfp9Dw9SA90wcNai-ufZwevzBx9t5KIVXJm2606VTU!mxtLjPvTAndYiwwqRJUXT5EibUoA6jXZQeObUGUY7mpINL7Iku1vQcDk9T25TByURpaoyjcqGn38iEm4CGA6mXJJVtrWtX94!X73z6lZpys9yoG3R6euPW0u!6-vHMtnN3iMgImVj8r5sfKf5hcWVm4sL9n-nLKeBk14NjR5YbsSE4kLrGHIoI8Nm4wZn7gytuE5DCbsA1ZqS-ArB1qfJpvFyvffk6vXyqv1QFC3uzjJlEC7FVsXWFFEd2OPreQiqVOOd5CkOBViXBdiitAmzzYYxIHkfCh1HOBHWLpbBtpiTbs11uuFjvWfA9Q0msqccE4XFAvU4OpvpgnkNu93HNBq!JJieoywIlTRvx7iTsJs64pb0bm6h!E9UkUg__",
+      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt-uTf1opTURikJR8CTC7LVQL6YVWYhWWgkaT5PZcTNhdmYyM5usFIsKWtCD4sdNUNCLUq!-EYIeCoIXQb2IiB94ETw5m2yatLinYed93nl-z!uuf4dCoqF0sdLEbYw4FhFarDcpsXN3355!PGWOcg8gVQBQMBr2DarKUnKKxZvD-uq7R39!eDBSg0Ib84S6agt7WIwj6jcVjZzuYKQwR0xYqlFiGTcoyK7FgpUvrr!-9r689tyD0QqMYm6lhVLXjZ-58QMniqieq0ABC9KQLViFsQqUQrNADdFMESZFr5uF4pBw2WomIqfbxcLefVeaqq0cef!i5yfP!lxbm3UcQZ9Dw9SA90wS16m-uf5wZvzBx9t5KN4rkzXd7dKpqvxYXJp2L8xLHSGsMGlQFF--hAk1qM1oB2VHTq1BlKN56eBSe6KDNT2Ho9PUNmR4MlWaGuOoXOjZNzLhJqDhQOYlzWTb61qV6fHanU-!MlNulpt1g05Pb9xa!l3bON617dwdIjJGJhH!6xbEin9YWp2duHD!Z!ZyBjjZ8eHYkZV6YggOpa4yhyJCfDapc-b-4LLbBKSwG3CVGamvAGxfqnwaLzeqX77OrJzqL5VnYX83YybRYmJVYl0hxbEdjr63kEqlznmewlCgFUmwHUrLgx0BjBHJk1gEMMqZoG6xFLaNjGRnd5frLtZ7FgLfUJJo6jNBeBJSv52DqT6Y75BbfVyzyWu6kxPUZYHSho15ZxL2Emfc0t6NTdU!FdskUw__"
+    ]
+  },
+  {
     "id": 239924,
     "publicado": "2026-11-27",
     "direccion": "Cstan San Pedro, 5",
@@ -521,6 +548,33 @@
     ]
   },
   {
+    "id": 270042,
+    "publicado": "2026-12-01",
+    "direccion": "Calle Mercedes Arteaga, 48",
+    "municipio": "Madrid",
+    "distrito": "Carabanchel",
+    "planta": 3,
+    "precio": 900,
+    "metros": 41.31,
+    "dormitorios": 1,
+    "aseos": 1,
+    "cee": "G",
+    "mascotas": false,
+    "amueblada": false,
+    "ascensor": true,
+    "calefacion": true,
+    "garaje": false,
+    "adaptada": false,
+    "piscina": false,
+    "porteria": false,
+    "trastero": false,
+    "imgs": [
+      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!Gpn600poIolAVPIkwey3Ui2lFFqKVVoLG02R23EyYnZnMzCYrxaKCFvSg-HETFPSi1Kt!hKCHguBFUC8i4gdeBE!ObjZNWtzTsPM-7zy!533XvkMx1lC-WG3hDkYcixAtNFqU2Nm7b88!njJHeQEgUQBQNBr2DKoqUnKKxZvD-uq7R39!FGCkDsUO5jF11RZ2sQiH1GspGjrdgVBhjpiwVKPYMm6Qn16LeStfXH!97X1l9XkBRqswirmVFsqZGy914!lOFFI9W4UiFqQp27ACY1UoB2aeGqKZIkyKXjcLpSHhktVMhE63gwW9-0yaqM0cef!S5yfP!lxbnXEcfp9Dw9SA90wcNai-ufZwevzBx9t5KIVXJm2606VTU!mxtHjQvTAndYiwwqRJUXT5EibUoA6jXZQeObUGUY7mpINL7Iku1vQcDk9T25TByURpaoyjcqGn38iEm4CG!amXJJVtrWtX943X73z6lZpys9yoG3R6euPW0u!6-vHMtnN3iMgImVj8r5sfKf5hcWVm4sL9n-nLKeBk14NjR5YbsSE4kLrGHIoI8Nm4wZn7gytuE5DCbsA1ZqS-ArB1qfJpvFyvffk6vXyqv1QFC3uzjJlEC7FVsXWFFEd2OPreQiqVOOd5CkOBViXBdiitAmzzYYxIHkfCh1HOBHWLpbBtpiTbs11uuFjvWfA9Q0msqccE4XFAvU4OpvpgnkNu93HNBq!JJieoywIlTRvx7iTsJs64pb0bm6h!JAUkWg__",
+      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!Gpn600poIolAqeBJh9lqoF9OKLKxWWgkaT5PJuJkwOzOZmU1WikUFLehB8eMmKOhFqVf!CEEPBcGLoF5ExA-8CJ6c3WyatLinYed93nl-z!uuf4dirKF8MWjhDkYcixAt1luU2Lm7b88!njJHeQEgUQBQNBr2DaoqUnKKxZvD-uq7R39!FGCkBsUO5jF11Rb2sAiH1GspGjrdoVBhjpiwVKPYMm6Qn16LBStfXH!97X1l7XkBRgMYxdxKC-XMjZe68XwnCqmeC6CIBWnKNqzCWADlhlmghmimCJOi181CaUi4bDUTodPtYo3efSZN1FaOvH!p85Nnf66tzToOv8-hYWrAeyaO6lTfXH84Pf7g4-08lMIrkzbd7dKpqvxYWppxL8xLHSKsMGlSFF2-hAk1qMNoF6VHTq1BlKN56eASe6KLNT2Hw9PUNmXjZKI0NcZRudDTb2TCTUDDwdRLksq217WDA-O1O59-pabcLDfrBp2e3ri1!Lu2cTyz7dzNEBkhE4v!dfMjxT8src5OXLj!M305BZzsenDsyEo9NgQ3pK4yhyIa-Gxc58z9wRW3CUhhN-AqM1JfAdi-VPk0Xm5Uv3ydXjnVX6qChf1Zxkyixdiq2LpCiiM7HH1vIZVKnPM8haFAA0mwHUqrADt8GCOSx5HwYZQzQd1iKWybKcnObJfrLtZ7FnzPUBJr6jFBeNygXicHU30wzyG3-7hmk9dkkxPUZYGSpo14dxL2Emfc0t6NTdQ!JgskWw__",
+      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt-uSf1opTURRKFY8CTC7LVQL6YVWYhWWglaT5PZcTNhdmYyM5usFIsKWtCD4sdNUNCLUq!-EYIeCoIXQb2IiB94ETw5u0matLinYed93nl-z!uuf4dioqF8sdrEbYw4FhFaqDcpsbN3355!PGmOcg8gVQBQNBr2DaoqUnKKxZtpffXdo78!PBhZhmIb84S6agt7WIwj6jcVjZzuUKQwR0xYqlFiGTcoyK7FvJUvrr!-9r6y9tyDQhUKmFtpoZy78TM3fuBEEdWzVShiQRqyBaswWoVyaOapIZopwqTodrNQGhIuWc1E5HS7WNi9z6Wp2srR61!6!OTZn2trM44j6HNomBzwnkniOtU31x9OjT34eLsXivfKZE13u3RqqncsLU67F-akjhBWmDQoii9fwoQa1Ga0g7Ijp9YgytGcdHCpPdHBmp7D0WlqGzI8mSpNjXFULvTsGxl3E9BwMPOSZrLtda3qgbHlO59-ZabcLDfrBp2e3ri19Ht543hu27k7TGSMTCL-1y2IFf-wuDozfuH-z-zlDHCi48OxIyv1xBAcSl1jDkWE-GxS58z9wRW3CUhhN-AaM1JfAdi-VL1pvNyoffk6tXKqv1Sehf15xkyihcSqxLpCimM7HH13IZVKnfNeCkOBViXBdigtD3YEMEokT2IRQIEzQd1iKWwbGcnOfJfrLtZ7FgLfUJJo6jNBeBJSv90DU30w3yG3-rhmk9fkkxPUZYHSho15ZwL2Emfc0u6NTdU!KBEkXA__"
+    ]
+  },
+  {
     "id": 271122,
     "publicado": "2026-07-02",
     "direccion": "Calle Trinquete, 17",
@@ -548,27 +602,29 @@
     ]
   },
   {
-    "id": 272819,
-    "publicado": "2026-10-29",
-    "direccion": "Calle Hortaleza, 76",
+    "id": 271279,
+    "publicado": "2026-12-01",
+    "direccion": "Calle Seco, 8",
     "municipio": "Madrid",
-    "distrito": "Centro",
-    "planta": 4,
-    "precio": 894.02,
-    "metros": 61.22,
+    "distrito": "Retiro",
+    "planta": 1,
+    "precio": 1450,
+    "metros": 61,
     "dormitorios": 2,
     "aseos": 1,
-    "cee": "E",
+    "cee": "D",
     "mascotas": false,
-    "amueblada": true,
+    "amueblada": false,
     "ascensor": true,
     "calefacion": true,
     "garaje": false,
     "adaptada": false,
     "piscina": false,
-    "porteria": false,
-    "trastero": true,
-    "imgs": []
+    "porteria": true,
+    "trastero": false,
+    "imgs": [
+      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!Gpn600poIolgUPIkwey3Ui2lFFqKVVoLG02R23EyYnZnMzCYrxaKCFvSg-HETFPSi1Kt!hKCHguBFUC8i4gdeBE!ObjZNWtzTsPM-7zy!533XvkMx1lC-WG3hDkYcixAtNFqU2Nm7b88!njJHeQEgUQBQNBr2DKoqUnKKxZvD-uq7R39!FGCkDsUO5jF11RZ2sQiH1GspGjrdgVBhjpiwVKPYMm6Qn16LeStfXH!97X1l9XkBRqswirmVFsqZGy914!lOFFI9W4UiFqQp27ACY1UoB2aeGqKZIkyKXjcLpSHhktVMhE63gwW9-0yaqM0cef!S5yfP!lxbnXEcfp9Dw9SA90wcNai-ufZwevzBx9t5KIVXJm2606VTU!mxtHjQvTAndYiwwqRJUXT5EibUoA6jXZQeObUGUY7mpINL7Iku1vQcDk9T25TByURpaoyjcqGn38iEm4CG!amXJJVtrWtX943X73z6lZpys9yoG3R6euPW0u!6-vHMtnN3iMgImVj8r5sfKf5hcWVm4sL9n-nLKeBk14NjR5YbsSE4kLrGHIoI8Nm4wZn7gytuE5DCbsA1ZqS-ArB1qfJpvFyvffk6vXyqv1QFC3uzjJlEC7FVsXWFFEd2OPreQiqVOOd5CkOBViXBdiitAmzzYYxIHkfCh1HOBHWLpbBtpiTbs11uuFjvWfA9Q0msqccE4XFAvU4OpvpgnkNu93HNBq!JJieoywIlTRvx7iTsJs64pb0bm6h!H!kkWA__"
+    ]
   },
   {
     "id": 273069,
@@ -595,6 +651,31 @@
       "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt-uSf1opTURRKEoeBJh9lqoF9OKLMRWrASNp8nsuJkwOzOZmU1WikUFLehB8eMmKOhFqRcv!g-CHgqCF0G9iIgfeBE8OZts2rS4p2Hnfd55fs!7rn6HYqKhfKHawh2MOBYRWmi0KLEzd96eezRpjnAPIFUAUDQa9mxUVaTkFIs3h!SVdw!!!vBgpA7FDuYJddUWdrEYR9RvKRo53YFIYY6YsFSjxDJuUJBdizkrn197!e19ZeWZB4UqFDC30kK558bP3PiBE0VUz1ShiAVpyjYsw2gVyqGZo4ZopgiTot!NQmlIuGg1E5HT7WBh!74nTdVmjrx!6fPjp3-urkw7jmDAoWFyg3c-iRtU31h9MDV2!-OtPBTvlcma7nTp1FR-LM2!dC!MSh0hrDBpUhRfuogJNajDaBdlR06tQZSjWengUnu8izU9i6NT1DZleCJVmhrjqFzo2Tcy7iagYX!mJc1kW-va1X1j9duffmWm3CzX6zY6Pbl-c!F3fe1Yz7Zzd5DIGJlE!K9bECv-4czy9Pj5ez-zlzPAia4PRw8vNRJDcCh1jTkUEeLTSYMz9wdX3CYghd2Aa8xIfRlg61Ll03ixVvvydWrp5GCpPAt7exkziRYSqxLrCimO7XD0!YVUKnXO8xSGAq1Kgu1QWh5sC2CUSJ7EIoACZ4K6xVLYNjOS7b1dbrhY71oIfENJoqnPBOFJSP1ODqYGYL5Dbg9wzTqv6U1OUJcFSps25t0J2E2ccUv7NzZV!wBJiyTr",
       "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt-uSf1opTURRKEoeBJh9lqoF9OKLMRWrASNp8nsuJkwOzOZmU1WikUFLehB8eMmKOhFqScP!g-CHgqCF0G9iIgfeBE8OZts2rS4p2Hnfd55fs!7rn6HYqKhfKHawh2MOBYRWmi0KLEzd96eezRpjnAPIFUAUDQa9mxUVaTkFIs3h!SVdw!!!vBgpA7FDuYJddUWdrEYR9RvKRo53YFIYY6YsFSjxDJuUJBdizkrn197!e19ZeWZB4UqFDC30kK558bP3PiBE0VUz1ShiAVpyjYsw2gVyqGZo4ZopgiTot!NQmlIuGg1E5HT7WBh!74nTdVmjrx!6fPjp3-urkw7jmDAoWFyg3c-iRtU31h9MDV2!-OtPBTvlcma7nTp1FR-LM2!dC!MSh0hrDBpUhRfuogJNajDaBdlR06tQZSjWengUnu8izU9i6NT1DZleCJVmhrjqFzo2Tcy7iagYX!mJc1kW-va1X1j9duffmWm3CzX6zY6Pbl-c!F3fe1Yz7Zzd5DIGJlE!K9bECv-4czy9Pj5ez-zlzPAia4PRw8vNRJDcCh1jTkUEeLTSYMz9wdX3CYghd2Aa8xIfRlg61Ll03ixVvvydWrp5GCpPAt7exkziRYSqxLrCimO7XD0!YVUKnXO8xSGAq1Kgu1QWh5sC2CUSJ7EIoACZ4K6xVLYNjOS7b1dbrhY71oIfENJoqnPBOFJSP1ODqYGYL5Dbg9wzTqv6U1OUJcFSps25t0J2E2ccUv7NzZV!wBLkSTs",
       "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt-uSf1opTURRKEoeBJh9lqoF9OKLMRWrASNp8nsuJkwOzOZmU1WikUFLehB8eMmKOhFqTfB!0HQQ0HwIqgXEfEDL4InZ5NNmxb3NOy8zzvP73nf1e9QTDSUL1RbuIMRxyJCC40WJXbmzttzjybNEe4BpAoAikbDno2qipScYvHmkL7y7uHfHx6M1KHYwTyhrtrCLhbjiPotRSOnOxApzBETlmqUWMYNCrJrMWfl82uvv72vrDzzoFCFAuZWWij33PiZGz9woojqmSoUsSBN2YZlGK1COTRz1BDNFGFS9LtZKA0JF61mInK6HSzs3!ekqdrMkfcvfX789M!VlWnHEQw4NExu8M4ncYPqG6sPpsbuf7yVh-K9MlnTnS6dmsqPpfmX7oVZqSOEFSZNiuJLFzGhBnUY7aLsyKk1iHI0Kx1cao93saZncXSK2qYMT6RKU2MclQs9-0bG3QQ07M-8pJlsa127um-sfvvTr8yUm-V63UanJ9dvLv6urx3r2XbuDhIZI5OI!3ULYsU!nFmeHj9!72f2cgY40fXh6OGlRmIIDqWuMYciQnw6aXDm!uCK2wSksBtwjRmpLwNsXap8Gi!Wal--Ti2dHCyVZ2FvL2Mm0UJiVWJdIcWxHY6-v5BKpc55nsJQoFVJsB1Ky4NtAYwSyZNYBFDgTFC3WArbZkayvbfLDRfrXQuBbyhJNPWZIDwJqd!JwdQAzHfI7QGuWec1vckJ6rJAadPGvDsBu4kzbmn!xqbqH02XJO0_"
+    ]
+  },
+  {
+    "id": 273687,
+    "publicado": "2026-12-01",
+    "direccion": "Avda Canillejas a Vic\u00e1lvaro, 65",
+    "municipio": "Madrid",
+    "distrito": "San Blas-Canillejas",
+    "planta": 2,
+    "precio": 1050,
+    "metros": 57.9,
+    "dormitorios": 2,
+    "aseos": 1,
+    "cee": "E",
+    "mascotas": false,
+    "amueblada": true,
+    "ascensor": false,
+    "calefacion": true,
+    "garaje": false,
+    "adaptada": false,
+    "piscina": false,
+    "porteria": false,
+    "trastero": false,
+    "imgs": [
+      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!GpH600poIolAUPIkwey3Ui2lFFlYrrQSNp8nsuJkwOzOZmU1WikUFLehB8eMmKOhFqVf!CEEPBcGLoF5ExA-8CJ6c3SRNLO5p2Hmfd57f877r36CUaKhcCFq4gxHHIkKLjRYldu7Om3OPps0RXgBIFQCUjIY9w6qqlJxi8fqQvvL24Z!vBRirQ6mDeUJdtYVdLMYR9VqKRk53IFKYIyYs1SixjBvkZ9diwcrn1159fVdde1aAYgBFzK20UMndeJkbz3eiiOq5AEpYkKZswyqMB1AJzQI1RDNFmBS9bhbKI8Jlq5mInG4HC3v3uTRV!3L0-5c!PX76--rarOPwBxwapoe8p5O4QfWN9QczE!c!3OqHUnhpsqY7XTo11T-Wl2bcC!NSRwgrTJoUxZcuYkIN6jDaRdmRU2sQ5WheOrjUHu9iTc!i6BS1TRmeSJWmxjgqF3r2jU26CWjYn3lJM9nWunawb6J---PPzJSb5WbdsNOT6zeXf9U3juW2nbuDRMbIJOJ!3fxY8fdLq7OT5-!9yF7OAKe6Hhw9vNJIDMGh1DXmUESIzyQNztwfXHWbgBR2A64xI!VlgK1L1Z!Gi43a5y8zKycHS1WwsDfPmEm0mFiVWFdIcWxHo-8tpFKpc95PYSTQQBJsR9IqwDYfxonkSSx8KHImqFsshW0zI9me73LDxXrXgu8ZShJNPSYIT0LqdfpgagDmOeT2ANds8pp8coK6LFDatDHvTsFu4oxb2ruxqfoLIf8kWQ__"
     ]
   },
   {
@@ -881,30 +962,6 @@
       "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt-uTf1opTURRKEoeBJh9lqoF9OKrEQrVoLG02QybibMzkxmZpOValFBC3pQ!LgJCnpR6tn!QdBDQfAiqBcR8QMvgqfObjZNLO5p2Hmfd57f876r36EQayhdqLRwByOORYgW6i1K7Ozdt-ceT5lD3ANIFAAUjIZdg6qylJxi8eaAvvru0d8fHozUoNDBPKau2sIOFuGQ-i1FQ6fbFyrMEROWahRbxg0K0msxb-WL66-!vS-vPPdgtAKjmFtpoZS58VM3fuBEIdWzFShgQZqyDcswVoFSw8xTQzRThEnR62ahOCRctJqJ0Om2sUbvPpMm6l-OvH!x85Nnf66tzDiOoM-hYWrAeyqO6lTfXH04Pf7g4-08FO-VSZtud-lUVX4snrjsXpiTOkRYYdKkKLp0ERNqUIfRLkqPnFqDKEdz0sEl9mgXa3oWhyepbcrGsURpaoyjcqGn38iEm4CGvamXJJVtrmtX9ozX7nz6lZpys9yoG3R6euPW4u!a2pHMtnO3n8gImVj8r1sQKf7hzPLMxPn7P9OXU8DJrg-HDy7VY0NwQ-oqcyiigU!Hdc7cH1x2m4AUdgOuMiP1FYDNS5VP4-Va9cvX6aXj!aXyLOzOMmYSLcRWxdYVUhzZ4eh7C6lU4pznKQwFWpEE26G0PNgSwBiRPI5EAKOcCeoWS2HbTEm2Zrtcd7HesxD4hpJYU58JwuMG9Ts5mOqD-Q653cc1G7wmm5ygLguUNG3Eu5OwkzjjlvZubKLWAdQcJLE_",
       "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt-uSf1opTURRKEoeBJh9lqoF9OKrKxWrASNp8lk3EyYnZnMzCYrpUUFLehB8eMmKOhFqWf!B0EPBcGLoF5ExA-8CJ6c3SRtWtzTsPM-7zy!531Xv0Mx0VC-FLZwByOORYTm6y1K7MzdtxceT5oj3ANIFQAUjYY9G1UVKTnF4s0hffXdo78!PBipQbGDeUJdtYVdLMYR9VuKRk53IFKYIyYs1SixjBsUZNdizsoX119!e19Zee5BIYQC5lZaKOdu!MyNHzhRRPVMCEUsSFO2YRlGQyg3zBw1RDNFmBS9bhZKQ8IFq5mInG4Ha!Tuc2mqNnP0-5c-P3n259rKtOMIBhwaJjd4zyRxneqbqw-nxh58vN0PxXtlsqY7XTpV1T-WTi25F2aljhBWmDQpiq9cxoQa1GG0i7Ijp9YgytGsdHCpPd7Fmp7H0Wlqm7JxIlWaGuOoXOjZNzLuJqBhf-YlzWRb69rhvrHanU-!MlNulut1G52e3ri18Lu2diy37dwdJDJGJhH!6xbEin84tzw9fvH-z-zlDHCi68PRw4v1xBDckLrKHIpo4LNJnTP3B1fcJiCF3YCrzEi9BLB1qfrTeLlW!fJ1avHkYKk8C3vzjJlE84lViXWFFMd2OPreQiqVOuf9FIYCDSXBdigtD7YFMEokT2IRQIEzQd1iKWybGcn2fJfrLtZ7FgLfUJJo6jNBeNKgfqcPpgZgvkNuD3DNOq!JJyeoywKlTRvz7gTsJs64pb0bm6p!1iIksg__",
       "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!GpH600poIolAUPIkwey3Ui2lFVlYrVoLG02QybibMzkxmZpOVYlBBC3pQ!LgJCnpR6tn!QdBDQfAiqBcR8QMvgidnN5s2Fvc07LzPO8!ved!Vb1CKNVQuBG3cxYhjEaLFRpsSO3fnzblH0-YQLwAkCgBKRsOujaqqlJxi8fqAvvL24Z!vBRirQ6mLeUxdtYUdLMIh9dqKhk63L1SYIyYs1Si2jBvkp9diwcrn1159fVddeVaAYgBFzK20UMnceKkbz3eikOq5AEpYkJbsQB!GA6g0zQI1RDNFmBSDbhbKI8Ilq5kInW4baw7uM2mi!uXI-5c!PX76--rKrOPwhxwapjd4T8VRg-obqw9mJu5!uJWHUnhp0qbbXTo1lR!LJ!ruhXmpQ4QVJi2KoksXMaEGdRntofTIqTWIcjQvHVxij!awpmdxeJLalmweS5SmxjgqF3r6jU26CWjYm3pJUtnmuk6wZ6J---PP1JSb5XrdRqcn128u!aqvHclsO3f7iYyQicX!uvmR4u!P9Gcnz9!7kb6cAk71PDh8cLkRG4KbUteYQxFNfDpucOb-4KrbBKSwG3CNGakvA2xeqnwaL9Zqn7!MLB8fLlXBwu4sYybRYmxVbF0hxZEdjX6wkEolznmewkiggSTYjqRVgC0-jBPJ40j4UORMULdYCttWSrI12-WGi!WuBd8zlMSaekwQHjep183B1BDMc8idIa5Z5zXZ5AR1WaCkZSPem4KdxBm3dHBjE!UX2Cgksw__"
-    ]
-  },
-  {
-    "id": 277177,
-    "publicado": "2026-06-23",
-    "direccion": "Calle Joaqu\u00edn Blume, 11",
-    "municipio": "M\u00f3stoles",
-    "planta": 9,
-    "precio": 1150,
-    "metros": 82,
-    "dormitorios": 2,
-    "aseos": 2,
-    "cee": "E",
-    "mascotas": false,
-    "amueblada": false,
-    "ascensor": true,
-    "calefacion": true,
-    "garaje": true,
-    "adaptada": false,
-    "piscina": false,
-    "porteria": false,
-    "trastero": false,
-    "imgs": [
-      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt-uSf1opTURRKEoeBJh9lqoF9OKLMRWrASNp8nsuJkwOzOZmU1WikUFLehB8eMmKOpFqVf!CEEPBcGLoF5ExA-8CJ6cTTZtWtzTsPM-7zy!531Xv0Mx0VC-UG3hDkYciwgtNFqU2Jk7b889mjRHuAeQKgAoGg17NqoqUnKKxZtD-sq7h39!eDBSh2IH84S6agu7WIwj6rcUjZzuQKQwR0xYqlFiGTcoyK7FnJUvrr3-9r6y8tyDQhUKmFtpodxz42du!MCJIqpnqlDEgjRlG5ZhtArl0MxRQzRThEnR72ahNCRctJqJyOl2sLB!35OmajNH3r!0-fGzP1dXph1HMODQMLnBO5!EDapvrD6YGrv!8VYeivfKZE13unRqKj-W5p-4F2aljhBWmDQpii9dxIQa1GG0i7Ijp9YgytGsdHCpPd7Fmp7F0SlqmzI8kSpNjXFULvTsGxl3E9CwP!OSZrKtde3qvrH67U-!MlNulut1G52eXr-5-Lu-dqxn27k7SGSMTCL-1y2IFf9wZnl6!Py9n9nLGeBE14ejh5caiSE4lLrGHIoI8emkwZn7gytuE5DCbsA1ZqS-DLB1qfJpvFyrffk6tXRysFSehb29jJlEC4lViXWFFMd2OPr-QiqVOud5CkOBViXBdigtD7YFMEokT2IRQIEzQd1iKWybGcn23i43XKx3LQS-oSTR1GeC8CSkficHUwMw3yG3B7hmndf0JieoywKlTRvz7gTsJs64pf0bm6p!JxAk2g__"
     ]
   },
   {
@@ -1533,34 +1590,6 @@
     ]
   },
   {
-    "id": 277544,
-    "publicado": "2026-10-15",
-    "modificado": "2026-10-21",
-    "direccion": "Avda \u00c1guilas, 28",
-    "municipio": "Madrid",
-    "distrito": "Latina",
-    "planta": 4,
-    "precio": 1400,
-    "metros": 60,
-    "dormitorios": 3,
-    "aseos": 1,
-    "cee": "E",
-    "mascotas": false,
-    "amueblada": true,
-    "ascensor": true,
-    "calefacion": false,
-    "garaje": false,
-    "adaptada": false,
-    "piscina": false,
-    "porteria": false,
-    "trastero": false,
-    "imgs": [
-      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!GpH600poIolAUvCjC7LVQL6YVWYi2WAlaT5PZcTNhdmYyM5usFIsKWtCD4sdNUNCLUq!-EYIeCoIXQb2IiB94ETw5u9k0aXFPw877vPP8nvdd-w6lWEPlYq2FOxhxLEI032hRYmfuvj3!eNIc5QWARAFAyWjYM6iqSskpFm8O6avvHv39UYCRJSh1MI-pq7awi0U4pF5L0dDpDoQKc8SEpRrFlnGD!PRazFn54vrrb--rq88LUKxBEXMrLVQyN17qxvOdKKR6pgYlLEhTtmEFRmtQCcwcNUQzRZgUvW4WykPCRauZCJ1uBwt695k0UZs58v7lz0-e!bm2Ou04!D6HhskB75k4alB9c-3h1NiDj7fzUAqvTNp0p0unrvJjeeGIe2FW6hBhhUmToujyJUyoQR1Guyg9cmoNohzNSgeX2BNdrOk5HJ6mtimDk4nS1BhH5UJPv5FxNwEN-1MvSSrbWteu7RtbuvPpV2rKzXKjbtDp6Y1bi7-X1o9ntp27g0RGyMTif938SPEPZ1emxy!c!5m-nAJOdD04dni5ERuCA6nrzKGIAC!EDc7cH1x1m4AUdgOuMyP1FYCtS5VP4-V6!cvXqeVT!aUqWNibZcwkmo-tiq0rpDiyw9H3FlKpxDnPUxgKtCYJtkNpFWCbD6NE8jgSPhQ5E9QtlsK2mZJsz3a54WK9Z8H3DCWxph4ThMcB9To5mOqDeQ653cc1G7wmm5ygLguUNG3EuxOwmzjjlvZubKL-ATQzJGI_",
-      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt-uSf1opTURRKEoeCrC7LVQL6YVWVhtsRK0niaTcTNhdmYyM5usFIsKWtCD4sdNUNCLUq!-EYIeCoIXQb2IiB94ETw5u0matLinYed93nl-z!uuf4dioqF8MWziNkYciwgt1JqU2Nm7b88!njTT3ANIFQAUjYZ9g6qKlJxi8eaIvvru0d8fHowsQ7GNeUJdtYU9LMYR9ZuKRk53KFKYIyYs1SixjBsUZNdi3soX119!e19Ze-5BIYQC5lZaKOdu!MyNHzhRRPVsCEUsSEO2YBVGQyjXzTw1RDNFmBTdbhZKQ8Ilq5mInG4Xq3fvc2mqtnL0-pc-P3n259rajOMI-hwaJge8Z5K4RvXN9YdTYw8-3u6F4r0yWdPdLp2q6h1Li9PuhTmpI4QVJg2K4suXMKEGtRntoOzIqTWIcjQnHVxqT3SwpudwdJrahqyfTJWmxjgqF3r2jYy7CWg4mHlJM9n2ulZ4YGz5zqdfmSk3y826QaenN24t!V7eOJ7bdu4OExkjk4j!dQtixT-cXZ0Zv3D!Z!ZyBjjR8eHY0ZVaYgiuS11lDkXU8WJS48z9wRW3CUhhN-AqM1JfAdi-VL1pvNyofvk6tXKqv1Sehf15xkyihcSqxLpCimM7HH13IZVKnfNeCkOBhpJgO5SWBzsCGCWSJ7EIoMCZoG6xFLaNjGRnvss1F-s9C4FvKEk09ZkgPKlTv90DU30w3yG3-rhmk9fkkxPUZYHSho15ZwL2Emfc0u6NTdU!NjkkYw__",
-      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!GpH600poIolAUPKkwey3Ui2lFFqItVoLW02R23EyYnZnMzCYrxaKCFvSg-HETFPSi1Kt!hKCHguBFUC8i4gdeBE!ObjZNWtzTsPM-7zy!533XvkMp1lC5WGvhDkYcixDNN1qU2Jm7b88!njRHeAEgUQBQMhr2DKqqUnKKxZtD-uq7R39!FGBkCUodzGPqqi3sYhEOqddSNHS6A6HCHDFhqUaxZdwgP70Wc1a-uP762!vq6vMCFGtQxNxKC5XMjZe68XwnCqmeqUEJC9KUbViB0RpUAjNHDdFMESZFr5uF8pBw0WomQqfbwYLefSZN1GaOvH!585Nnf66tTjsOv8-hYXLAeyaOGlTfXHs4Nfbg4-08lMIrkzbd6dKpq!xYXjjqXpiVOkRYYdKkKLp8CRNqUIfRLkqPnFqDKEez0sEl9kQXa3oOh6epbcrgZKI0NcZRudDTb2TcTUDD!tRLksq21rVr-8aW7nz6lZpys9yoG3R6euPW4u-l9eOZbefuIJERMrH4Xzc!UvzD2ZXp8Qv3f6Yvp4ATXQ-OHV5uxIbgQOo6cygiwAtxgzP3B1fdJiCF3YDrzEh9BWDrUuXTeLle!!J1avlUf6kKFvZmGTOJ5mOrYusKKY7scPS9hVQqcc7zFIYCrUmC7VBaBdjmwyiRPI6ED0XOBHWLpbBtpiTbs11uuFjvWfA9Q0msqccE4XFAvU4OpvpgnkNu93HNBq!JJieoywIlTRvx7gTsJs64pb0bm6h!OD8kZA__"
-    ]
-  },
-  {
     "id": 277547,
     "publicado": "2026-10-15",
     "modificado": "2026-10-16",
@@ -2013,29 +2042,6 @@
     ]
   },
   {
-    "id": 277619,
-    "publicado": "2026-11-12",
-    "direccion": "Avda Cantarranas, 11",
-    "municipio": "Alcorc\u00f3n",
-    "planta": 3,
-    "precio": 1200,
-    "metros": 81,
-    "dormitorios": 3,
-    "aseos": 1,
-    "mascotas": false,
-    "amueblada": false,
-    "ascensor": true,
-    "calefacion": true,
-    "garaje": false,
-    "adaptada": false,
-    "piscina": false,
-    "porteria": false,
-    "trastero": false,
-    "imgs": [
-      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!GpH600poIolAUPIkwey3Ui2lFFlarRoLG02R23EyYnZnMzCYrxaKCFvSg-HETFPSi1Kt!hKCHguBFUC8i4gdeBE!ObpI2Fvc07LzPO8!ved!Vb1BKNFQuBG3cxYhjEaHFZpsSO3fnzblH0-YQLwCkCgBKRsOujaqqlJxi8fqAvvL24Z!vBRhrQKmLeUJdtYUdLMYR9dqKRk63L1KYIyYs1SixjBvkZ9diwcrn1159fVddeVaAYgBFzK20UMndeJkbz3eiiOq5AEpYkJbswDKMB1AJzQI1RDNFmBT9bhbKI8Ka1UxETreNhf37XJqqfzkG!cufHj!9fXVl1nH4Qw4N0xu8J5O4SfWN1QczE!c!3BqEUnhpsqbbXTp1NTiWT9fcC!NSRwgrTFoUxZcuYkIN6jLaQ9mRU2sQ5WheOrjUHu1hTc!i6AS1LRkeS5WmxjgqF3r2jU26CWjYm3lJM9nmuk6wZ6Jx--PPzJSb5XrdRqcn12!WfjXWjuS2nbv9RMbIJOJ!3fxY8fdnlmcnz9!7kb2cAU71PDh8cKmZGIJDqevMoYgQn0qanLk!uOo2ASnsBlxnRurLAJuXajCNF2v1z19mlo4Pl6pgYXeeMZNoMbEqsa6Q4tiORt9fSKVS53yQwkiggSTYjqRVgC0-jBPJk1j4UORMULdYCttWRrI13-Wmi!WuBd8zlCSaekwQnoTU6w7A1BDMc8idIa5Z5zX55AR1WaC0ZWPem4KdxBm3tH9jU!UXjTwkjg__"
-    ]
-  },
-  {
     "id": 277625,
     "publicado": "2026-11-13",
     "modificado": "2026-11-13",
@@ -2409,6 +2415,30 @@
     ]
   },
   {
+    "id": 277658,
+    "publicado": "2026-11-25",
+    "direccion": "Avda Dos de Mayo, 35",
+    "municipio": "M\u00f3stoles",
+    "planta": 4,
+    "precio": 1100,
+    "metros": 61.47,
+    "dormitorios": 3,
+    "aseos": 1,
+    "cee": "F",
+    "mascotas": false,
+    "amueblada": true,
+    "ascensor": true,
+    "calefacion": false,
+    "garaje": true,
+    "adaptada": false,
+    "piscina": false,
+    "porteria": false,
+    "trastero": false,
+    "imgs": [
+      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!Gpn600poIolAU9CLC7LVQL6YVWYhWWgkaT5PZcTNhdmYyM5usFIsKWtCD4sdNUNCLUq!-EYIeCoIXQb2IiB94ETw5u9k0aXFPw877vPP8nvdd-w7FWEP5YrWFOxhxLEK00GhRYmfvvj3!eMoc5QWARAFA0WjYM6iqSMkpFm8O6avvHv39UYCROhQ7mMfUVVvYxSIcUq-laOh0B0KFOWLCUo1iy7hBfnot5q18cf31t!eV1ecFGK3CKOZWWihnbrzUjec7UUj1bBWKWJCmbMMKjFWhHJh5aohmijApet0slIaES1YzETrdDhb07jNpojZz5P1Ln588-3NtdcZx-H0ODVMD3jNx1KD65trD6fEHH2!noRRembTpTpdOTeXH0uIR98Kc1CHCCpMmRdHlS5hQgzqMdlF65NQaRDmakw4usSe6WNNzODxNbVMGJxOlqTGOyoWefiMTbgIa9qdeklS2ta5d3Tdev!PpV2rKzXKjbtDp6Y1bS7!r68cz287dQSIjZGLxv25-pPiHxZWZiQv3f6Yvp4CTXQ-OHV5uxIbgQOoacygiwGfjBmfuD664TUAKuwHXmJH6CsDWpcqn8XK99uXr9PKp!lIVLOzNMmYSLcRWxdYVUhzZ4eh7C6lU4pznKQwFWpUE26G0CrDNhzEieRwJH0Y5E9QtlsK2mZJsz3a54WK9Z8H3DCWxph4ThMcB9To5mOqDeQ653cc1G7wmm5ygLguUNG3Eu5OwmzjjlvZubKL-ATApJGA_"
+    ]
+  },
+  {
     "id": 277659,
     "publicado": "2026-11-25",
     "modificado": "2026-11-26",
@@ -2558,30 +2588,6 @@
     ]
   },
   {
-    "id": 277671,
-    "publicado": "2026-11-26",
-    "direccion": "Avda Fuenlabrada, 79",
-    "municipio": "Legan\u00e9s",
-    "planta": 1,
-    "precio": 950,
-    "metros": 43,
-    "dormitorios": 1,
-    "aseos": 1,
-    "cee": "E",
-    "mascotas": false,
-    "amueblada": true,
-    "ascensor": true,
-    "calefacion": true,
-    "garaje": true,
-    "adaptada": false,
-    "piscina": false,
-    "porteria": false,
-    "trastero": false,
-    "imgs": [
-      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt-uTf1opTURRKEoeBJh9lqoF9OKLKxWrQSNp8lk3EyYnZnMzCYrxaKCFvSg-HETFPSi1Kt!hKCHguBFUC8i4gdeBC92Ntk0sbinYed93nl-z!uufoNCoqF0IWziNkYciwgt1JqU2Nk7b849mjKHuAeQKgAoGA27BlVlKTnF4vUBfeXtwz!fPRipQqGNeUJdtYUdLMYR9ZuKRk63L1KYIyYs1SixjBsUZNdi3srn1159fVdeeebBaAijmFtpodR142du!MCJIqpnQyhgQRqyBcswFkKpbuapIZopwqTodbNQHBIuWs1E5HTbWL1335Wm6l-OvH!x0-Onv6-uzDiOoM-hYWrAezKJa1TfWH0wPX7!w608FO-lyZpud-lUVH4snv7rXpiTOkJYYdKgKL50ERNqUJvRDsqOnFqDKEdz0sGl9mgHa3oWRyeobcj6sVRpaoyjcqFn38iEm4CGvZmXNJNtrmuFe8artz!-zEy5WW7UDTo9uX5z8Vd17UjXtnO3n8gYmUT8r1sQK!7-zPLMxPl7P7KXM8DJjg-HDy7VEkNwXeoKcyiijk8lNc7cH1x2m4AUdgOuMCP1ZYDNS5VP48Va5fOX6aXj!aXyLOzuZswkWkisSqwrpDi2w9H3FlKp1DnPUxgKNJQE26G0PNgSwBiRPIlFAKOcCeoWS2HbyEi2dne55mK9ayHwDSWJpj4ThCd16rdzMNUH8x1yq49rNnhNd3KCuixQ2rAx70zCTuKMW9q7salaB-lTJTo_"
-    ]
-  },
-  {
     "id": 277672,
     "publicado": "2026-11-27",
     "direccion": "Calle R\u00edo Narcea, 2",
@@ -2654,5 +2660,75 @@
     "imgs": [
       "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt-uSf1opTURRKEoeBJh9lqoF9OKLEQrrQSNp8nsuJkwOzOZmU1WikUFLehB8eMmKOhFqVf!CEEPBcGLoF5ExA-8CJ6c3SRNLO5p2Hmfd57f877r36CYaChfqLZwByOORYQWGy1K7NydN-ceTZsj3ANIFQAUjYY9w6qKlJxi8fqQvvL24Z!vHozVodjBPKGu2sIuFuOI-i1FI6c7ECnMEROWapRYxg0KsmuxYOXza6--vqusPfOgUIUC5lZaKOdu!MyNHzhRRPVcFYpYkKZswyqMV6EcmgVqiGaKMCl63SyURoTLVjMROd0OFvbuc2mq!uXo9y99evz099W1WccRDDg0TA95Tydxg-ob6w9mJu5!uNUPxXtpsqY7XTo11T-WlqbcC!NSRwgrTJoUxZcuYkIN6jDaRdmRU2sQ5WheOrjUHu9iTc!i6BS1TRmeSJWmxjgqF3r2jU26CWjYn3lJM9nWunZ130T99sefmSk3y826Yacn128u!6pvHMttO3cHiYyRScT!ugWx4u-XVmcnz9!7kb2cAU51fTh6eKWRGIJDqWvMoYgQn0kanLk!uOI2ASnsBlxjRurLAFuXqj-NFxu1z19mVk4OlsqzsDfPmEm0mFiVWFdIcWxHo-8tpFKpc95PYSTQqiTYjqTlwbYAxonkSSwCKHAmqFsshW0zI9me73LDxXrXQuAbShJNfSYIT0Lqd!pgagDmO-T2ANds8pp8coK6LFDatDHvTsFu4oxb2ruxqfoLBaskSw__"
     ]
+  },
+  {
+    "id": 277679,
+    "publicado": "2026-12-01",
+    "direccion": "Calle Mart\u00edn de Vargas, 10",
+    "municipio": "Madrid",
+    "distrito": "Arganzuela",
+    "planta": 4,
+    "precio": 1400,
+    "metros": 48,
+    "dormitorios": 2,
+    "aseos": 1,
+    "cee": "F",
+    "mascotas": false,
+    "amueblada": false,
+    "ascensor": true,
+    "calefacion": true,
+    "garaje": false,
+    "adaptada": false,
+    "piscina": false,
+    "porteria": true,
+    "trastero": false,
+    "imgs": [
+      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt-uTf1opTUpiEJR8CTC7LVQL6YVWYhWWgkaT5PZcTNhdmYyM5usFIsKWtCD4sdNUNCLUq!-EYIeCoIXQb2IiB94ETw5u0matLinYed93nl-z!uuf4dCoqF0sdLEbYw4FhFarDcpsXN3355!PGWOcg8gVQBQMBr2DarKUnKKxZvD-uq7R39!eDBSg0Ib84S6agt7WIwj6jcVjZzuYKQwR0xYqlFiGTcoyK7FgpUvrr!-9r689tyD0QqMYm6lhVLuxs!c-IETRVTPVaCABWnIFqzCWAVKoVmghmimCJOi281CcUi4bDUTkdPtYmH3PpemaitHr3!x85Nnf66tzTqOoM-hYWrAeyaJ61TfXH84M!7g4-1eKN4rkzXd7dKpqt6xuDTtXpiXOkJYYdKgKL58CRNqUJvRDsqOnFqDKEfz0sGl9kQHa3oOR6epbcjwZKo0NcZRudCzb2TCTUDDgcxLmsm217Uq-8drdz79yky5WW7WDTo9vXFr-Xdt43hu27k7RGSMTCL-1y2IFf-wtDo7ceH-z-zlDHCy48OxIyv1xBAcSl1lDkWE-GxS58z9wWW3CUhhN-AqM1JfAdi-VL1pvNyofvk6s3Kqv1Sehek8YybRYmJVYl0hxbEdjr67kEqlznkvhaFAK5JgO5SWBzsCGCOSJ7EIYJQzQd1iKWwbGcnOfJfrLtZ7FgLfUJJo6jNBeBJSv90DU30w3yG3-rhmk9fkkxPUZYHSho15ZxL2Emfc0u6NTdU!D8kkUA__"
+    ]
+  },
+  {
+    "id": 277681,
+    "publicado": "2026-12-01",
+    "direccion": "Calle Cardenal Cisneros, 78",
+    "municipio": "Madrid",
+    "distrito": "Chamber\u00ed",
+    "planta": 1,
+    "precio": 1900,
+    "metros": 61,
+    "dormitorios": 2,
+    "aseos": 2,
+    "mascotas": false,
+    "amueblada": true,
+    "ascensor": true,
+    "calefacion": true,
+    "garaje": false,
+    "adaptada": false,
+    "piscina": false,
+    "porteria": false,
+    "trastero": false,
+    "imgs": []
+  },
+  {
+    "id": 277682,
+    "publicado": "2026-12-01",
+    "direccion": "Calle Sierra del Castillo, 11",
+    "municipio": "Madrid",
+    "distrito": "Puente de Vallecas",
+    "planta": 1,
+    "precio": 1050,
+    "metros": 32,
+    "dormitorios": 1,
+    "aseos": 1,
+    "cee": "E",
+    "mascotas": false,
+    "amueblada": true,
+    "ascensor": true,
+    "calefacion": true,
+    "garaje": false,
+    "adaptada": false,
+    "piscina": false,
+    "porteria": false,
+    "trastero": false,
+    "imgs": []
   }
 ]

@@ -443,6 +443,28 @@
     ]
   },
   {
+    "id": 265549,
+    "publicado": "2026-12-02",
+    "direccion": "Calle Andes, 1",
+    "municipio": "Paracuellos de Jarama",
+    "planta": 2,
+    "precio": 1200,
+    "metros": 79.2,
+    "dormitorios": 3,
+    "aseos": 2,
+    "cee": "C",
+    "mascotas": false,
+    "amueblada": false,
+    "ascensor": true,
+    "calefacion": true,
+    "garaje": true,
+    "adaptada": false,
+    "piscina": false,
+    "porteria": true,
+    "trastero": true,
+    "imgs": []
+  },
+  {
     "id": 265916,
     "publicado": "2026-12-02",
     "direccion": "Calle Eugenia de Montijo, 93",
@@ -2574,5 +2596,28 @@
     "imgs": [
       "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt-uTf1opTURRKEoeBJh9lqoF9OKLEQrrQSNp8nsuJkwOzOZmU1WisUKWtCD4sdNUNCLUq!-EYIeCoIXQb2IiB94ETw5m2yatLinYed93nl-z!uuf4dCoqF0qdLEbYw4FhFaqDcpsbN33154PGWOcQ8gVQBQMBr2DarKUnKKxZsj-tq7R39!eDBSg0Ib84S6agt7WIwj6jcVjZzuUKQwR0xYqlFiGTcoyK7FvJUvrr!-9r689tyD0QqMYm6lhVLXjZ-58QMniqierUABC9KQLViBsQqUQjNPDdFMESZFr5uF4pBwyWomIqfbxcLefVeaqq0cef!i5yfP!qyuzTiOoM-hYWrAezaJ61TfXH84Pf7g4-08FO-VyZrudulUVX4sLq66F-akjhBWmDQoiq9cxoQa1Ga0g7Ijp9YgytGcdHCpPdnBmp7H0RlqGzI8lSpNjXFULvTsG5lwE9BwMPOSZrLtda3KgfHanU-!MlNulpt1g05Pb9xa-l3bONG17dwdJjJGJhH!6xbEin9YXJmZuHj!Z!ZyBjjZ8eH40eV6YggOpa4yhyJCfC6pc-b-4LLbBKSwG3CVGamvAmxfqnwaLzeqX75OL5!uL5VnYX83YybRQmJVYl0hxbEdjr63kEqlznmewlCgFUmwHUrLgx0BjBHJk1gEMMqZoG6xFLaNjGRnd5frLtZ7FgLfUJJo6jNBeBJSv52DqT6Y75BbfVyzyWu6kxPUZYHSho15ZxL2Emfc0t6NTdU!7FckvQ__"
     ]
+  },
+  {
+    "id": 277696,
+    "publicado": "2026-12-09",
+    "direccion": "Calle Villajoyosa, 79",
+    "municipio": "Madrid",
+    "distrito": "Villaverde",
+    "planta": 3,
+    "precio": 950,
+    "metros": 56,
+    "dormitorios": 3,
+    "aseos": 1,
+    "cee": "E",
+    "mascotas": false,
+    "amueblada": false,
+    "ascensor": false,
+    "calefacion": true,
+    "garaje": false,
+    "adaptada": false,
+    "piscina": false,
+    "porteria": false,
+    "trastero": false,
+    "imgs": []
   }
 ]

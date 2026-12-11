@@ -5,7 +5,7 @@
 		<link>https://s-nt-s.github.io/plan-alquila-sia/pisos.rss</link>
 		<description>Lista de pisos del Plan Alquila y el Plan Sia</description>
 		<language>es-ES</language>
-		<lastBuildDate>Thu, 10 Dec 2026 21:33:59 GMT</lastBuildDate>
+		<lastBuildDate>Fri, 11 Dec 2026 11:18:18 GMT</lastBuildDate>
 		<generator>rfeed v1.1.1</generator>
 		<docs>https://github.com/svpino/rfeed/blob/master/README.md</docs>
 		<item>
@@ -633,14 +633,6 @@
 			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277617?2026-11-12</guid>
 		</item>
 		<item>
-			<title>1400€ Carabanchel</title>
-			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277625</link>
-			<description>C/ Vía Lusitana, 25,&lt;br/&gt;9º con ascensor,&lt;br/&gt;91m², 3 🛏,&lt;br/&gt;2 🛀, 1 📷.&lt;br/&gt;alq/277625</description>
-			<pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-			<category>Carabanchel</category>
-			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277625?2026-11-13</guid>
-		</item>
-		<item>
 			<title>1466€ Fuencarral-El Pardo</title>
 			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277629</link>
 			<description>Av. Monasterio de El Escorial, 73,&lt;br/&gt;3º con ascensor,&lt;br/&gt;73m², 2 🛏,&lt;br/&gt;2 🛀, 1 📷.&lt;br/&gt;alq/277629</description>
@@ -735,6 +727,14 @@
 			<pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
 			<category>Fuencarral-El Pardo</category>
 			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277660?2026-11-26</guid>
+		</item>
+		<item>
+			<title>990€ Ciempozuelos</title>
+			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277661</link>
+			<description>C/ Olimpia, 1,&lt;br/&gt;6º con ascensor,&lt;br/&gt;57m², 3 🛏,&lt;br/&gt;1 🛀, 3 📷.&lt;br/&gt;alq/277661</description>
+			<pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+			<category>Ciempozuelos</category>
+			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277661?2026-11-25</guid>
 		</item>
 		<item>
 			<title>1252.45€ Tres Cantos</title>
@@ -911,6 +911,30 @@
 			<pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
 			<category>Usera</category>
 			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277697?2026-12-10</guid>
+		</item>
+		<item>
+			<title>1190€ Puente de Vallecas</title>
+			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277698</link>
+			<description>C/ Sierra del Castillo, 6,&lt;br/&gt;1º sin ascensor,&lt;br/&gt;65m², 3 🛏,&lt;br/&gt;1 🛀, 3 📷.&lt;br/&gt;alq/277698</description>
+			<pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+			<category>Puente de Vallecas</category>
+			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277698?2026-12-10</guid>
+		</item>
+		<item>
+			<title>1300€ Ciudad Lineal</title>
+			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277699</link>
+			<description>C/ Virgen del Val, 23,&lt;br/&gt;3º con ascensor,&lt;br/&gt;51m², 2 🛏,&lt;br/&gt;1 🛀, 0 📷.&lt;br/&gt;alq/277699</description>
+			<pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+			<category>Ciudad Lineal</category>
+			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277699?2026-12-11</guid>
+		</item>
+		<item>
+			<title>650€ Centro</title>
+			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277700</link>
+			<description>C/ Salitre, 22,&lt;br/&gt;4º sin ascensor,&lt;br/&gt;0 🛏,&lt;br/&gt;1 🛀, 0 📷.&lt;br/&gt;alq/277700</description>
+			<pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+			<category>Centro</category>
+			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277700?2026-12-11</guid>
 		</item>
 	</channel>
 </rss>

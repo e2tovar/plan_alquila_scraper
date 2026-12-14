@@ -783,6 +783,7 @@
   {
     "id": 276838,
     "publicado": "2026-12-10",
+    "modificado": "2026-12-14",
     "direccion": "Calle M\u00e9ntrida, 18",
     "municipio": "Madrid",
     "distrito": "Hortaleza",
@@ -801,7 +802,9 @@
     "piscina": false,
     "porteria": false,
     "trastero": false,
-    "imgs": []
+    "imgs": [
+      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt-uSf1opTURRKEoeBJh9lqoF9OKLKxWWgkaT5PJuJkwOzOZmU1WikUFLehB8eMmKOhFqVf!CEEPBUEQQb2IiB94ETw5u0natLinYed93nl-z!uufodioqF8IWzhDkYciwjN11uU2Jk7b849mjRHuAeQKgAoGg17NqoqUnKKxetD-srbh39!eDBSg2IH84S6agu7WIwj6rcUjZzuQKQwR0xYqlFiGTcoyK7FnJXPr7369q6y8syDQggFzK20UM7d-JkbP3CiiOqZEIpYkKZswzKMhlBumDlqiGaKMCl63SyUhoSLVjMROd0O1ujd59JUbebo9y99fvz0z9WVaccRDDg0TG7wnk7iOtU3Vh9Mjd3!eKsfivfSZE13unSqqn8sLbx3L8xKHSGsMGlSFF-6iAk1qMNoF2VHTq1BlKNZ6eBSe7yLNT2Lo1PUNmXjRKo0NcZRudCzb2TcTUDD!sxLmsm21rXDfWO1259-ZabcLNfrNjo9uX5z8Xdt7Vhu27k7SGSMTCL-1y2IFf-wsDw9fv7ez-zlDHCi68PRw0v1xBDckLrKHIpo4DNJnTP3B1fcJiCF3YCrzEh9GWDrUvWn8WKt-uXr1NLJwVJ5FvbmGTOJ5hOrEusKKY7tcPS9hVQqdc77KQwFGkqC7VBaHmwLYJRInsQigAJngrrFUtg2M5Lt-S7XXax3LQS-oSTR1GeC8KRB!U4fTA3AfIfcHuCadV6TT05QlwVKmzbm3QnYTZxxS3s3NlX!AKKCJRc_"
+    ]
   },
   {
     "id": 276844,
@@ -1194,31 +1197,6 @@
     ]
   },
   {
-    "id": 277504,
-    "publicado": "2026-09-30",
-    "direccion": "Calle Maudes, 50",
-    "municipio": "Madrid",
-    "distrito": "Chamber\u00ed",
-    "planta": 0,
-    "precio": 850,
-    "metros": 25,
-    "dormitorios": 1,
-    "aseos": 1,
-    "cee": "G",
-    "mascotas": false,
-    "amueblada": true,
-    "ascensor": true,
-    "calefacion": false,
-    "garaje": false,
-    "adaptada": false,
-    "piscina": false,
-    "porteria": false,
-    "trastero": false,
-    "imgs": [
-      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!GpH600poIolAUPIkw67FQL6YVWViNWAkaT5PJuJkwOzOZmU1WikUFLehB8eMmKOhFqWf!B0EPBcGLoF5ExA-8CJ6c3WzaWNzTsPM-7zy!531Xv0Ep1lC5EHRwDyOORYhqzQ4ldu7Om3OPps0hXgBIFACUjIZdG1VVKTnF4vUBfeXtwz!fCzDWgFIP85i6ags7WIRD6nUUDZ1uX6gwR0xYqlFsGTfIT6!FgpXPr736-q668qwAxQCKmFtpoZK58VI3nu9EIdVzAZSwIG3ZhWUYD6DSMgvUEM0UYVIMulkojwgXrWYidLptrDW4z6SJ-pcj71!-9Pjp76srs47DH3JomN7gPRVHTapvrD6Ymbj!4VYeSuGlSZtud-nUVX4s1464F-alDhFWmLQpii5dxIQa1GO0j9Ijp9YgytG8dHCJPdbHmp7F4Ulq27J1PFGaGuOoXOjpNzbpJqBhb-olSWWb67rBnonG7Y8!U1Nulut1G52eXL-5-KuxdjSz7dztJzJCJhb!6-ZHir8!szw7ef7ej!TlFHCq78Hhg0vN2BDckrrOHIpo4dNxkzP3B1fdJiCF3YDrzEh9GWDzUuXTeLFW!!xlZunEcKkKFnZnGTOJarFVsXWFFEd2NPrBQiqVOOd5CiOBBpJgO5JWAbb4ME4kjyPhQ5EzQd1iKWzbKcnWbJebLta7FnzPUBJr6jFBeNyiXi8HU0MwzyF3h7hmnddkkxPUZYGSto14fwp2Emfc0sGNTdRfRHckag__"
-    ]
-  },
-  {
     "id": 277528,
     "publicado": "2026-10-09",
     "direccion": "Calle Santa Susana, 28",
@@ -1317,6 +1295,33 @@
     "trastero": false,
     "imgs": [
       "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!GpH600poIolAUPIkwey3Ui2lFFlYjVoLW02QybibMzkxmZpOVYlFBC3pQ!LgJCnpR6tU!QtBDQfAiqBcp4gdeBE!ObjZNLO5p2Hmfd57f875r36AUa6hcDNq4ixHHIkS1RpsSO3f37fnH0-YILwAkCgBKRsOeYVVVSk6xeHNIX3336M!3AowtQamLeUxdtYVdLMIh9dqKhk53IFSYIyYs1Si2jBvkp9diwcoX119!fV9dfV6AYgBFzK20UMnceKkbz3eikOq5AEpYkJbswAqMB1BpmgVqiGaKMCn63SyUR4SLVjMROt0O1uzfZ9JE!cuR9y9!fvLs97XVWcfhDzg0TA95T8dRg-qbaw9nJh58vJ2HUnhl0qY7XTp1lR!LtQ33wrzUIcIKkxZF0eVLmFCDuoz2UHrk1BpEOZqXDi6xx3tY03M4PEVtSzZPJEpTYxyVCz39xibdBDTsT70kqWxrXSfYN7F059PP1JSb5WbdsNPTG7cWfy2tH8tsO3cHiYyQicX!uvmR4h!OrsxOXrj!I305BZzqeXD08HIjNgQ3pa4zhyKa-Ezc4Mz9wVW3CUhhN-A6M1JfAdi6VPk0Xq7Xv2zMLJ8cLFXBwt4sYyZRLbYqtq6Q4siORt9fSKUS5zxPYSTQQBJsR9IqwDYfxonkcSR8KHImqFsshW0rJdme7XLDxXrPgu8ZSmJNPSYIj5vU6-ZgagDmOeTOANds8ppscoK6LFDSshHvTcFu4oxb2r-xifoLuMElIg__"
+    ]
+  },
+  {
+    "id": 277540,
+    "publicado": "2026-10-15",
+    "direccion": "Calle Doctor Blanco Soler, 12",
+    "municipio": "Madrid",
+    "distrito": "Latina",
+    "planta": 8,
+    "precio": 1350,
+    "metros": 72,
+    "dormitorios": 2,
+    "aseos": 1,
+    "cee": "E",
+    "mascotas": false,
+    "amueblada": true,
+    "ascensor": false,
+    "calefacion": true,
+    "garaje": false,
+    "adaptada": false,
+    "piscina": false,
+    "porteria": false,
+    "trastero": false,
+    "imgs": [
+      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!GpH600poIolAUPIkwey3Ui2lFFlarVoLG02R23EyYnZnMzCYrxaKCFvSg-HETFOxFqVf!CEEPBcGLoF5ExA-8CJ6cTTZtWtzTsPM-7zy!531Xv0Mp0VC5FLRwByOORYTmGy1K7My9txeeTJojvACQKgAoGQ17NqqqUnKKxZtD-tq7x39!FGCkDqUO5gl11RZ2sRhH1GspGjndgUhhjpiwVKPEMm6Qn12LOStf3Hj97X11-XkBigEUMbfSQqXnxsvceL4TRVTPBFDCgjRlG5ZgNIBKaOaoIZopwqTod7NQHhIuWM1E5HQ7WNi!70lTtZkj71!-!HTlz!XlacfhDzg0TG7wnk7iBtW3Vh9NjT38eCcPpfDKZE13unRqKj-Wz664F2aljhBWmDQpiq9cxoQa1GG0i7Ijp9YgytGsdHCpPd7Fmp7H0SlqmzI8kSpNjXFULvTsGxl3E9CwP!OSZrKtde1g31j97qdfmSk3y!W6jU7Pbt5e-F1fO9az7dwdJDJGJhH!6-bHin84tzQ9fvHBz-zlDHCi68HRw4uNxBAcSl1jDkWE-EzS4Mz9wVW3CUhhN-AaM1JfBdi6VPk0Xq7VvnydWjw5WKqChb29jJlE84lViXWFFMd2OPr-QiqVOud5CkOBBpJgO5RWAbb5MEokT2LhQ5EzQd1iKWybGcn23i43XKz3LfieoSTR1GOC8CSkXicHUwMwzyG3B7hmndf0JieoywKlTRvz7gTsJs64pf0bm6p!MTEk3w__",
+      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt-uTf1opTURRKEoeBJh9lqoF9OKLKxWrQSNp8lk3EyYnZnMzCYrxaKCFvSg-HETFNSDUq!-EYIeCoIXQb2IiB94ETx1Ntk0sbinYed93nl-z!uufodCoqF0IWziNkYciwgt1JqU2Nk7b889mjKHuAeQKgAoGA27BlVlKTnF4s0BfeXdw78!PBipQqGNeUJdtYUdLMYR9ZuKRk63L1KYIyYs1SixjBsUZNdi3soX115!e19eee7BaAijmFtpodR142du!MCJIqpnQyhgQRqyBcswFkKpbuapIZopwqTodbNQHBIuWs1E5HTbWL1335Wm6l-OvH!x8-Onf66uzDiOoM-hYWrAezKJa1TfWH0wPX7!4608FO-VyZpud-lUVH4snn7mXpiTOkJYYdKgKL50ERNqUJvRDsqOnFqDKEdz0sGl9mgHa3oWRyeobcj6sVRpaoyjcqFn38iEm4CGvZmXNJNtrmuFe8artz!9yky5WW7UDTo9uX5z8Xd17UjXtnO3n8gYmUT8r1sQK!7hzPLMxPl7P7OXM8DJjg-HDy7VEkNwXeoKcyiijk8lNc7cH1x2m4AUdgOuMCP1ZYDNS5VP4-Va5cvX6aXj!aXyLOzuZswkWkisSqwrpDi2w9H3FlKp1DnPUxgKNJQE26G0PNgSwBiRPIlFAKOcCeoWS2HbyEi2dne55mK9ayHwDSWJpj4ThCd16rdzMNUH8x1yq49rNnhNd3KCuixQ2rAx70zCTuKMW9q7salaBzM3JOA_",
+      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt-uTf1opTURRKEoeBJh9lqoF9OKLKxWrQSNp8lk3EyYnZnMzCYrxaKCFvSg-HETFBRBqVf!CEEPBcGLoF5ExA-8CJ46m2yaWNzTsPM-7zy!531Xv0Mh0VC6EDZxGyOORYQWak1K7Oydt-ceTZlD3ANIFQAUjIZdg6qylJxi8eaAvvLu4d8fHoxUodDGPKGu2sIOFuOI-k1FI6fbFynMEROWapRYxg0Ksmsxb-WLa6-!vS-vPPdgNIRRzK20UOq68TM3fuBEEdWzIRSwIA3ZgmUYC6FUN!PUEM0UYVL0ulkoDgkXrWYicrptrN6770pT9S9H3r!4-fHTP1dXZhxH0OfQMDXgPZnENapvrD6YHr!!8VYeivfKZE23u3QqKj8WTz9zL8xJHSGsMGlQFF-6iAk1qM1oB2VHTq1BlKM56eBSe7SDNT2LoxPUNmT9WKo0NcZRudCzb2TCTUDD3sxLmsk217XCPePV259-ZabcLDfqBp2eXL-5-Lu6dqRr27nbT2SMTCL-1y2IFf9wZnlm4vy9n9nLGeBkx4fDB5dqiSG4LnWFORRRx6eSGmfuDy67TUAKuwFXmJH6MsDmpcqn8XKt8uXr9NLx!lJ5FnZ3M2YSLSRWJdYVUhzb4eh7C6lU6pznKQwFGkqC7VBaHmwJYIxInsQigFHOBHWLpbBtZCRbu7tcc7HetRD4hpJEU58JwpM69ds5mOqD-Q651cc1G7ymOzlBXRYobdiYdyZhJ3HGLe3d2FStAzU9JOE_"
     ]
   },
   {
@@ -2322,31 +2327,6 @@
     ]
   },
   {
-    "id": 277687,
-    "publicado": "2026-12-03",
-    "direccion": "Calle Soto del Real, 1",
-    "municipio": "Madrid",
-    "distrito": "Fuencarral-El Pardo",
-    "planta": 0,
-    "precio": 850,
-    "metros": 30,
-    "dormitorios": 1,
-    "aseos": 1,
-    "cee": "E",
-    "mascotas": false,
-    "amueblada": true,
-    "ascensor": false,
-    "calefacion": true,
-    "garaje": false,
-    "adaptada": false,
-    "piscina": false,
-    "porteria": false,
-    "trastero": false,
-    "imgs": [
-      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!Gpn600poIolAUPIkwey3US9OKLKxWWgkaT5PZcTNhdmYyM5usFIsKWtCD4sdNUNCLUq!-EYIeCoIXQb2IiB94ETw5u0matLinYed93nl-z!uuf4dioqF8MWjiNkYciwgt1puU2Nm7b88!njLHeAEgVQBQNBr2DaoqUnKKxZsj-uq7R39!FGCkBsU25gl11Rb2sBhH1GsqGjndoUhhjpiwVKPEMm6Qn12LBStfXH!97X1l7XkBRgMYxdxKC-XcjZe58XwniqieDaCIBWnIFqzCWADl0CxQQzRThEnR7WahNCRctpqJyOl2sbB7n0tTtZWj17!0-cmzP9fWZhyH3-fQMDXgPZPEdapvrj-cHn!w8XYvlMIrkzXd7dKpqt6xtDTnXpiXOkJYYdKgKL58CRNqUJvRDsqOnFqDKEfz0sGldq6DNT2Ho9PUNmR4MlWaGuOoXOjZNzLhJqDhYOYlzWTb61rBgfHanU-!MlNulpt1g05Pb9xa!l3bOJHbdu4OExkjk4j!dfNjxT8src5MXLj!M3s5A5zseHD86Eo9MQSHUleZQxEhPpvUOXN!cMVtAlLYDbjKjNRXALYvVW8aLzeqX75Or5zqL1XBwv48YybRYmJVYl0hxbEdjr67kEqlznkvhaFAA0mwHUqrADt8GCOSJ7HwYZQzQd1iKWwbGcnOfJfrLtZ7FnzPUJJo6jFBeBJSr90DU30wzyG3-rhmk9fkkxPUZYHSho15ZxL2Emfc0u6NTdU!atckfQ__"
-    ]
-  },
-  {
     "id": 277688,
     "publicado": "2026-12-03",
     "modificado": "2026-12-09",
@@ -2581,12 +2561,12 @@
   {
     "id": 277700,
     "publicado": "2026-12-11",
-    "modificado": "2026-12-12",
+    "modificado": "2026-12-14",
     "direccion": "Calle Salitre, 22",
     "municipio": "Madrid",
     "distrito": "Centro",
     "planta": 4,
-    "precio": 650,
+    "precio": 750,
     "dormitorios": 0,
     "aseos": 1,
     "mascotas": false,

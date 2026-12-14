@@ -5,7 +5,7 @@
 		<link>https://s-nt-s.github.io/plan-alquila-sia/pisos.rss</link>
 		<description>Lista de pisos del Plan Alquila y el Plan Sia</description>
 		<language>es-ES</language>
-		<lastBuildDate>Sat, 12 Dec 2026 04:42:18 GMT</lastBuildDate>
+		<lastBuildDate>Mon, 14 Dec 2026 16:31:21 GMT</lastBuildDate>
 		<generator>rfeed v1.1.1</generator>
 		<docs>https://github.com/svpino/rfeed/blob/master/README.md</docs>
 		<item>
@@ -323,10 +323,10 @@
 		<item>
 			<title>1300€ Hortaleza</title>
 			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/276838</link>
-			<description>C/ Méntrida, 18,&lt;br/&gt;3º sin ascensor,&lt;br/&gt;58m², 2 🛏,&lt;br/&gt;1 🛀, 0 📷.&lt;br/&gt;alq/276838</description>
-			<pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+			<description>C/ Méntrida, 18,&lt;br/&gt;3º sin ascensor,&lt;br/&gt;58m², 2 🛏,&lt;br/&gt;1 🛀, 1 📷.&lt;br/&gt;alq/276838</description>
+			<pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
 			<category>Hortaleza</category>
-			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/276838?2026-12-10</guid>
+			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/276838?2026-12-14</guid>
 		</item>
 		<item>
 			<title>1368€ Torrejón de Ardoz</title>
@@ -449,14 +449,6 @@
 			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277490?2026-09-30</guid>
 		</item>
 		<item>
-			<title>850€ Chamberí</title>
-			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277504</link>
-			<description>C/ Maudes, 50,&lt;br/&gt;Bajo con ascensor,&lt;br/&gt;25m², 1 🛏,&lt;br/&gt;1 🛀, 1 📷.&lt;br/&gt;alq/277504</description>
-			<pubDate>Wed, 30 Sep 2026 00:00:00 GMT</pubDate>
-			<category>Chamberí</category>
-			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277504?2026-09-30</guid>
-		</item>
-		<item>
 			<title>1600€ Hortaleza</title>
 			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277528</link>
 			<description>C/ Santa Susana, 28,&lt;br/&gt;5º con ascensor,&lt;br/&gt;74m², 3 🛏,&lt;br/&gt;2 🛀, 1 📷.&lt;br/&gt;alq/277528</description>
@@ -487,6 +479,14 @@
 			<pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
 			<category>Retiro</category>
 			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277534?2026-11-05</guid>
+		</item>
+		<item>
+			<title>1350€ Latina</title>
+			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277540</link>
+			<description>C/ Doctor Blanco Soler, 12,&lt;br/&gt;8º sin ascensor,&lt;br/&gt;72m², 2 🛏,&lt;br/&gt;1 🛀, 3 📷.&lt;br/&gt;alq/277540</description>
+			<pubDate>Thu, 15 Oct 2026 00:00:00 GMT</pubDate>
+			<category>Latina</category>
+			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277540?2026-10-15</guid>
 		</item>
 		<item>
 			<title>980€ Navalafuente</title>
@@ -809,14 +809,6 @@
 			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277686?2026-12-04</guid>
 		</item>
 		<item>
-			<title>850€ Fuencarral-El Pardo</title>
-			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277687</link>
-			<description>C/ Soto del Real, 1,&lt;br/&gt;Bajo sin ascensor,&lt;br/&gt;30m², 1 🛏,&lt;br/&gt;1 🛀, 1 📷.&lt;br/&gt;alq/277687</description>
-			<pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-			<category>Fuencarral-El Pardo</category>
-			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277687?2026-12-03</guid>
-		</item>
-		<item>
 			<title>1295€ Puente de Vallecas</title>
 			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277688</link>
 			<description>Cmno Valderribas, 29,&lt;br/&gt;2º sin ascensor,&lt;br/&gt;31m², 2 🛏,&lt;br/&gt;1 🛀, 3 📷.&lt;br/&gt;alq/277688</description>
@@ -889,12 +881,12 @@
 			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277699?2026-12-12</guid>
 		</item>
 		<item>
-			<title>650€ Centro</title>
+			<title>750€ Centro</title>
 			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277700</link>
 			<description>C/ Salitre, 22,&lt;br/&gt;4º sin ascensor,&lt;br/&gt;0 🛏,&lt;br/&gt;1 🛀, 1 📷.&lt;br/&gt;alq/277700</description>
-			<pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+			<pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
 			<category>Centro</category>
-			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277700?2026-12-12</guid>
+			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277700?2026-12-14</guid>
 		</item>
 	</channel>
 </rss>

@@ -5,7 +5,7 @@
 		<link>https://s-nt-s.github.io/plan-alquila-sia/pisos.rss</link>
 		<description>Lista de pisos del Plan Alquila y el Plan Sia</description>
 		<language>es-ES</language>
-		<lastBuildDate>Tue, 15 Dec 2026 13:35:20 GMT</lastBuildDate>
+		<lastBuildDate>Wed, 16 Dec 2026 06:55:08 GMT</lastBuildDate>
 		<generator>rfeed v1.1.1</generator>
 		<docs>https://github.com/svpino/rfeed/blob/master/README.md</docs>
 		<item>
@@ -79,14 +79,6 @@
 			<pubDate>Mon, 01 Sep 2025 00:00:00 GMT</pubDate>
 			<category>Usera</category>
 			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/sia/32429?2025-09-01</guid>
-		</item>
-		<item>
-			<title>1100€ Fuencarral-El Pardo</title>
-			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/204314</link>
-			<description>C/ Puentedeume, 7,&lt;br/&gt;4º con ascensor,&lt;br/&gt;41m², 2 🛏,&lt;br/&gt;1 🛀, 1 📷.&lt;br/&gt;alq/204314</description>
-			<pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-			<category>Fuencarral-El Pardo</category>
-			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/204314?2026-11-27</guid>
 		</item>
 		<item>
 			<title>2500€ Arganzuela</title>
@@ -887,6 +879,38 @@
 			<pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
 			<category>Villaverde</category>
 			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277708?2026-12-15</guid>
+		</item>
+		<item>
+			<title>1000€ Carabanchel</title>
+			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277709</link>
+			<description>C/ Fernán Caballero, 23,&lt;br/&gt;3º sin ascensor,&lt;br/&gt;54m², 2 🛏,&lt;br/&gt;2 🛀, 0 📷.&lt;br/&gt;alq/277709</description>
+			<pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+			<category>Carabanchel</category>
+			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277709?2026-12-15</guid>
+		</item>
+		<item>
+			<title>1050€ Pinto</title>
+			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277710</link>
+			<description>C/ Aragón, 19,&lt;br/&gt;2º con ascensor,&lt;br/&gt;80m², 3 🛏,&lt;br/&gt;1 🛀, 0 📷.&lt;br/&gt;alq/277710</description>
+			<pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+			<category>Pinto</category>
+			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277710?2026-12-15</guid>
+		</item>
+		<item>
+			<title>1000€ San Blas-Canillejas</title>
+			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277711</link>
+			<description>C/ San Faustino, 100,&lt;br/&gt;3º sin ascensor,&lt;br/&gt;60m², 3 🛏,&lt;br/&gt;1 🛀, 0 📷.&lt;br/&gt;alq/277711</description>
+			<pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+			<category>San Blas-Canillejas</category>
+			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277711?2026-12-15</guid>
+		</item>
+		<item>
+			<title>1200€ Retiro</title>
+			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277712</link>
+			<description>C/ Gandía, 8,&lt;br/&gt;3º con ascensor,&lt;br/&gt;62m², 2 🛏,&lt;br/&gt;1 🛀, 0 📷.&lt;br/&gt;alq/277712</description>
+			<pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+			<category>Retiro</category>
+			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277712?2026-12-15</guid>
 		</item>
 	</channel>
 </rss>

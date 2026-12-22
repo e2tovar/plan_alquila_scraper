@@ -5,7 +5,7 @@
 		<link>https://s-nt-s.github.io/plan-alquila-sia/pisos.rss</link>
 		<description>Lista de pisos del Plan Alquila y el Plan Sia</description>
 		<language>es-ES</language>
-		<lastBuildDate>Mon, 21 Dec 2026 17:36:29 GMT</lastBuildDate>
+		<lastBuildDate>Tue, 22 Dec 2026 13:07:04 GMT</lastBuildDate>
 		<generator>rfeed v1.1.1</generator>
 		<docs>https://github.com/svpino/rfeed/blob/master/README.md</docs>
 		<item>
@@ -79,6 +79,14 @@
 			<pubDate>Mon, 01 Sep 2025 00:00:00 GMT</pubDate>
 			<category>Usera</category>
 			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/sia/32429?2025-09-01</guid>
+		</item>
+		<item>
+			<title>995€ Tetuán</title>
+			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/200859</link>
+			<description>C/ Veza, 36,&lt;br/&gt;2º con ascensor,&lt;br/&gt;40m², 1 🛏,&lt;br/&gt;1 🛀, 0 📷.&lt;br/&gt;alq/200859</description>
+			<pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+			<category>Tetuán</category>
+			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/200859?2026-12-22</guid>
 		</item>
 		<item>
 			<title>1100€ San Blas-Canillejas</title>
@@ -207,6 +215,14 @@
 			<pubDate>Thu, 24 Sep 2026 00:00:00 GMT</pubDate>
 			<category>Salamanca</category>
 			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/262540?2026-09-24</guid>
+		</item>
+		<item>
+			<title>1400€ Escorial, El</title>
+			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/263565</link>
+			<description>C/ Estación, 3,&lt;br/&gt;2º con ascensor,&lt;br/&gt;90m², 3 🛏,&lt;br/&gt;2 🛀, 1 📷.&lt;br/&gt;alq/263565</description>
+			<pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+			<category>Escorial, El</category>
+			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/263565?2026-12-22</guid>
 		</item>
 		<item>
 			<title>1200€ Tetuán</title>
@@ -511,6 +527,14 @@
 			<pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
 			<category>Alcorcón</category>
 			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277569?2026-10-22</guid>
+		</item>
+		<item>
+			<title>1342.97€ Hortaleza</title>
+			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277579</link>
+			<description>C/ José Antonio Coderch, 52,&lt;br/&gt;7º con ascensor,&lt;br/&gt;87m², 3 🛏,&lt;br/&gt;2 🛀, 3 📷.&lt;br/&gt;alq/277579</description>
+			<pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
+			<category>Hortaleza</category>
+			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277579?2026-10-26</guid>
 		</item>
 		<item>
 			<title>1200€ Coslada</title>
@@ -999,6 +1023,22 @@
 			<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
 			<category>Rozas de Madrid, Las</category>
 			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277733?2026-12-21</guid>
+		</item>
+		<item>
+			<title>1200€ Alpedrete</title>
+			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277734</link>
+			<description>C/ Santa Quiteria, 22,&lt;br/&gt;2º sin ascensor,&lt;br/&gt;86m², 3 🛏,&lt;br/&gt;2 🛀, 1 📷.&lt;br/&gt;alq/277734</description>
+			<pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+			<category>Alpedrete</category>
+			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277734?2026-12-22</guid>
+		</item>
+		<item>
+			<title>1200€ Ciudad Lineal</title>
+			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277735</link>
+			<description>C/ Cidra, 2,&lt;br/&gt;2º con ascensor,&lt;br/&gt;63m², 2 🛏,&lt;br/&gt;1 🛀, 1 📷.&lt;br/&gt;alq/277735</description>
+			<pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+			<category>Ciudad Lineal</category>
+			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277735?2026-12-22</guid>
 		</item>
 	</channel>
 </rss>

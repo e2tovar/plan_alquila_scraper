@@ -2,6 +2,7 @@
   {
     "id": 200859,
     "publicado": "2026-12-22",
+    "modificado": "2026-12-22",
     "direccion": "Calle Veza, 36",
     "municipio": "Madrid",
     "distrito": "Tetu\u00e1n",
@@ -20,7 +21,11 @@
     "piscina": true,
     "porteria": true,
     "trastero": true,
-    "imgs": []
+    "imgs": [
+      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!GpH600poIolAUPIkwey3Ui2lFFlYrRoLW02R23EyYnZnMzCYrxaKCFvSg-HETFPSi1Kt!hKCHguBFUC8i4gdeBE!ObpImLe5p2Hmfd57f875r36GUaKhcDFq4gxHHIkKLjRYldu7u2!OPp80RXgBIFQCUjIY9w6qqlJxi8eaQvvru0d8fBRhbglIH84S6agu7WIwj6rUUjZzuQKQwR0xYqlFiGTfIz67FgpUvrr!-9r66-rwAxQCKmFtpoZK78TI3nu9EEdVzAZSwIE3ZhhUYD6ASmgVqiGaKMCl63SyUR4Q1q5mInG4HC3v3uTRVmzn6!cufnzz7c2111nH4Aw4N00Pe00ncoPrm2sOZiQcfb!dDKbwyWdOdLp266h!LNetemJc6Qlhh0qQovnwJE2pQh9Euyo6cWoMoR!PSwaX2eBdreg5Hp6htyvBEqjQ1xlG50LNvbNJNQMP-zEuaybbWtYN9E0t3Pv3KTLlZbtQNOz29cav2e2n9WG7buTtIZIxMIv7XzY8V!3B2ZXbywv2f2csZ4FTXg6OHlxuJITiUus4cigjxmaTBmfuDq24TkMJuwHVmpL4CsHWp-tN4uV7!8nVm-eRgqQoW9uYZM4kWE6sS6wopju1o9L2FVCp1zvspjAQaSILtSFoF2ObDOJE8iYUPRc4EdYulsG1mJNvzXW64WO9Z8D1DSaKpxwThSUi9Th9MDcA8h9we4JoNXpNPTlCXBUqbNubdKdhNnHFLezc2Vf8A1BAksQ__",
+      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtkstrU0EUxk9jUh-ttCaCKBQFVyLM3RbqxrQiF6IVI0HrajIZbybMnZnMI7lSLCpoQReKj52goBulbv0jBF0UBDeCuhERH7gRXDn3JmnS4l0Nd8535vt956x9h4LTULpYaeEORhyLCC3WW5TYubtvzz-eNkd4DiBRAFAwGvYMq8pScorFm0P66rtHf3!kYGwJCh3MHfXVFnaxGEc0aCkaed2BSGGOmLBUI2cZNyhMr8WClS-uv!72vrz6PAf5CuQxt9JCKXMTpG6C0IsiqucqUMCCNGUbVmC8AqWGWaCGaKYIk6LXzUJxRFi1monI63awRu8-kyZqM0e!f!Hzk2d!rq3Oeo5wwKFhesh72sV1qm-uPZyZePDxdj-U3CuTNt3p06mp!rFYdf6FeakjhBUmTYriy5cwoQZ1GO2i9MipNYhyNC89XGKPd7Gm53B0itqmbJxIlKbGeCofevqNTfoJaNifeklS2da6dmXfxNKdT79SU36WG3XDTk9v3Kr-Xlo!ltn27g4SGSPjxP-6hbHiH86uzE5euP8zfTkFnOoGcPTwct0ZghtS15hHEQ18xtU5839w2W8CUtgPuMaM1FcAti5Vfxov12tfvs4snxwsVc7C3ixjJtGis8pZX0hxbEej7y2kUol33k9hJNCKJNiOpJWDbSGME8ldLELIcyaoXyyFbTMl2Z7tct3Hes9CGBhKnKYBE4S7Bg06fTA1AAs8cnuAazZ4TTY5QX0WKGnamHenYDfxxi3t3dhE!QPWFiSy",
+      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!GpH600poIolAUPIkwey3Ui2lFFlYrRoLW02R23EyYnZnMzCYrxaKCFvSg-HETFPSi1Kt!hKCHguBFUC8i4gdeBE!ObpImLe5p2Hmfd57f875r36GUaKhcDFq4gxHHIkKLjRYldu7u2!OPp80RXgBIFQCUjIY9w6qqlJxi8eaQvvru0d8fBRhbglIH84S6agu7WIwj6rUUjZzuQKQwR0xYqlFiGTfIz67FgpUvrr!-9r66-rwAxQCKmFtpoZK78TI3nu9EEdVzAZSwIE3ZhhUYD6ASmgVqiGaKMCl63SyUR4Q1q5mInG4HC3v3uTRVmzn6!cufnzz7c2111nH4Aw4N00Pe00ncoPrm2sOZiQcfb!dDKbwyWdOdLp266h!LtY57YV7qCGGFSZOi-PIlTKhBHUa7KDtyag2iHM1LB5fa412s6TkcnaK2KcMTqdLUGEflQs--sUk3AQ37My9pJtta1w72TSzd-fQrM-VmuVE37PT0xq3a76X1Y7lt5-4gkTEyifhfNz9W!MPZldnJC!d!Zi9ngFNdD44eXm4khuBQ6jpzKCLEZ5IGZ-4PrrpNQAq7AdeZkfoKwNal6k!j5Xr9y9eZ5ZODpSpY2JtnzCRaTKxKrCukOLaj0fcWUqnUOe-nMBJoIAm2I2kVYJsP40TyJBY-FDkT1C2WwraZkWzPd7nhYr1nwfcMJYmmHhOEJyH1On0wNQDzHHJ7gGs2eE0-OUFdFiht2ph3p2A3ccYt7d3YVP0D2Bwksw__"
+    ]
   },
   {
     "id": 206948,
@@ -157,6 +162,7 @@
   {
     "id": 235499,
     "publicado": "2026-12-16",
+    "modificado": "2026-12-22",
     "direccion": "Calle Magdalena, 2",
     "municipio": "Navacerrada",
     "planta": "Casa",
@@ -173,7 +179,9 @@
     "piscina": true,
     "porteria": false,
     "trastero": true,
-    "imgs": []
+    "imgs": [
+      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!GpH600poIolAUPIkwey3Ui2lFFlYrRoLW02R23EyYnZnMzCZbikUFLehB8eMmKOhFqVf!CEEPBcGLoF5ExA-8CJ6c3SRNLO5p2Hmfd57f877r36CUaKhcDFq4gxHHIkKLjRYldu7Om!OPps0RXgBIFQCUjIY9w6qqlJxi8fqQvvL24Z!vBRhbglIH84S6agu7WIwj6rUUjZzuQKQwR0xYqlFiGTfIz67FgpXPr736-q669qwAxQCKmFtpoZK78TI3nu9EEdVzAZSwIE3ZhlUYD6ASmgVqiGaKMCl63SyUR4Q1q5mInG4HC3v3uTRV!3L0-5c!PX76--rarOPwBxwapoe8p5O4QfWN9QczE!c!3OqHUnhpsqY7XTp11T-Wa8vuhXmpI4QVJk2K4uVLmFCDOox2UXbk1BpEOZqXDi61x7tY03M4OkVtU4YnUqWpMY7KhZ59Y5NuAhr2Z17STLa1rh3sm1i6!fFnZsrNcrNu2OnJ9Zu1X0sbx3Lbzt1BImNkEvG!bn6s-Puzq7OTF-79yF7OAKe6Hhw9vNJIDMGh1HXmUESIzyQNztwfXHWbgBR2A64zI!VlgK1L1Z!Gi4365y8zKycHS1WwsDfPmEm0mFiVWFdIcWxHo-8tpFKpc95PYSTQQBJsR9IqwDYfxonkSSx8KHImqFsshW0zI9me73LDxXrXgu8ZShJNPSYIT0LqdfpgagDmOeT2ANds8pp8coK6LFDatDHvTsFu4oxb2ruxqfoL3i4ktg__"
+    ]
   },
   {
     "id": 236133,

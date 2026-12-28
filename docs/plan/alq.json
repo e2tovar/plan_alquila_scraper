@@ -184,33 +184,6 @@
     ]
   },
   {
-    "id": 236133,
-    "publicado": "2026-12-01",
-    "direccion": "Calle Jaime el Conquistador, 38",
-    "municipio": "Madrid",
-    "distrito": "Arganzuela",
-    "planta": 1,
-    "precio": 1200,
-    "metros": 50,
-    "dormitorios": 2,
-    "aseos": 1,
-    "cee": "E",
-    "mascotas": false,
-    "amueblada": true,
-    "ascensor": true,
-    "calefacion": true,
-    "garaje": false,
-    "adaptada": false,
-    "piscina": false,
-    "porteria": false,
-    "trastero": false,
-    "imgs": [
-      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!Gpn600pooolAUPIkwey3Ui2lFFqKVVoLG02R23EyYnZnMzCYrxaKCFvSg-HETFPSi1Kt!hKCHguBFUC8i4gdeBE!ObjZNWtzTsPM-7zy!533XvkMx1lC-WG3hDkYcixAtNFqU2Nm7b88!njJHeQEgUQBQNBr2DKoqUnKKxZvD-uq7R39!FGCkDsUO5jF11RZ2sQiH1GspGjrdwVBhjpiwVKPYMm6Qn16LeStfXH!97X1l9XkBRqswirmVFsqZGy914!lOFFI9W4UiFqQp27ACY1UoB2aeGqKZIkyKXjcLpSHhktVMhE63gwW9-0yaqM0cef!S5yfP!lxbnXEcfp9Dw9SA90wcNai-ufZwevzBx9t5KIVXJm2606VTU!mxtLjPvTAndYiwwqRJUXT5EibUoA6jXZQeObUGUY7mpINL7Iku1vQcDk9T25TByURpaoyjcqGn38iEm4CGA6mXJJVtrWtX94!X73z6lZpys9yoG3R6euPW0u!6-vHMtnN3iMgImVj8r5sfKf5hcWVm4sL9n-nLKeBk14NjR5YbsSE4kLrGHIoI8Nm4wZn7gytuE5DCbsA1ZqS-ArB1qfJpvFyvffk6vXyqv1QFC3uzjJlEC7FVsXWFFEd2OPreQiqVOOd5CkOBViXBdiitAmzzYYxIHkfCh1HOBHWLpbBtpiTbs11uuFjvWfA9Q0msqccE4XFAvU4OpvpgnkNu93HNBq!JJieoywIlTRvx7iTsJs64pb0bm6h!Ec8kUQ__",
-      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!Gpn600pqIolAUPIkwey3Ui2lFFqKVVoLG02R23EyYnZnMzCYrxaKCFvSg-HETFPSi1Kt!hKCHguBFUC8i4gdeBE!ObjZNWtzTsPM-7zy!533XvkMx1lC-WG3hDkYcixAtNFqU2Nm7b88!njJHeQEgUQBQNBr2DKoqUnKKxZvD-uq7R39!FGCkDsUO5jF11RZ2sQiH1GspGjrdwVBhjpiwVKPYMm6Qn16LeStfXH!97X1l9XkBRqswirmVFsqZGy914!lOFFI9W4UiFqQp27ACY1UoB2aeGqKZIkyKXjcLpSHhktVMhE63gwW9-0yaqM0cef!S5yfP!lxbnXEcfp9Dw9SA90wcNai-ufZwevzBx9t5KIVXJm2606VTU!mxtLjPvTAndYiwwqRJUXT5EibUoA6jXZQeObUGUY7mpINL7Iku1vQcDk9T25TByURpaoyjcqGn38iEm4CGA6mXJJVtrWtX94!X73z6lZpys9yoG3R6euPW0u!6-vHMtnN3iMgImVj8r5sfKf5hcWVm4sL9n-nLKeBk14NjR5YbsSE4kLrGHIoI8Nm4wZn7gytuE5DCbsA1ZqS-ArB1qfJpvFyvffk6vXyqv1QFC3uzjJlEC7FVsXWFFEd2OPreQiqVOOd5CkOBViXBdiitAmzzYYxIHkfCh1HOBHWLpbBtpiTbs11uuFjvWfA9Q0msqccE4XFAvU4OpvpgnkNu93HNBq!JJieoywIlTRvx7iTsJs64pb0bm6h!E9UkUg__",
-      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt-uTf1opTURikJR8CTC7LVQL6YVWYhWWgkaT5PZcTNhdmYyM5usFIsKWtCD4sdNUNCLUq!-EYIeCoIXQb2IiB94ETw5m2yatLinYed93nl-z!uuf4dCoqF0sdLEbYw4FhFarDcpsXN3355!PGWOcg8gVQBQMBr2DarKUnKKxZvD-uq7R39!eDBSg0Ib84S6agt7WIwj6jcVjZzuYKQwR0xYqlFiGTcoyK7FgpUvrr!-9r689tyD0QqMYm6lhVLXjZ-58QMniqieq0ABC9KQLViFsQqUQrNADdFMESZFr5uF4pBw2WomIqfbxcLefVeaqq0cef!i5yfP!lxbm3UcQZ9Dw9SA90wS16m-uf5wZvzBx9t5KN4rkzXd7dKpqvxYXJp2L8xLHSGsMGlQFF--hAk1qM1oB2VHTq1BlKN56eBSe6KDNT2Ho9PUNmR4MlWaGuOoXOjZNzLhJqDhQOYlzWTb61qV6fHanU-!MlNulpt1g05Pb9xa!l3bON617dwdIjJGJhH!6xbEin9YWp2duHD!Z!ZyBjjZ8eHYkZV6YggOpa4yhyJCfDapc-b-4LLbBKSwG3CVGamvAGxfqnwaLzeqX77OrJzqL5VnYX83YybRYmJVYl0hxbEdjr63kEqlznmewlCgFUmwHUrLgx0BjBHJk1gEMMqZoG6xFLaNjGRnd5frLtZ7FgLfUJJo6jNBeBJSv52DqT6Y75BbfVyzyWu6kxPUZYHSho15ZxL2Emfc0t6NTdU!FdskUw__"
-    ]
-  },
-  {
     "id": 242067,
     "publicado": "2026-11-19",
     "direccion": "Calle Conde de Pe\u00f1alver, 58",
@@ -545,33 +518,6 @@
     ]
   },
   {
-    "id": 271122,
-    "publicado": "2026-07-02",
-    "direccion": "Calle Trinquete, 17",
-    "municipio": "Madrid",
-    "distrito": "Hortaleza",
-    "planta": 7,
-    "precio": 1650,
-    "metros": 116.27,
-    "dormitorios": 3,
-    "aseos": 2,
-    "cee": "D",
-    "mascotas": false,
-    "amueblada": true,
-    "ascensor": true,
-    "calefacion": true,
-    "garaje": true,
-    "adaptada": true,
-    "piscina": false,
-    "porteria": false,
-    "trastero": false,
-    "imgs": [
-      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt-uTf1opTURRKEoeBJh9lqoF9OKrEQrVoLG02QybibMzkxmZpOVYlFBC3pQ!LgJCnpR6lH8HwQ9FAQvgnoRET!wInjq7GbTxOKehp33eef5Pe-7-h0KsYbShUoLdzDiWIRood6ixM7eeXvu0ZQ5xD2ARAFAwWjYNagqS8kpFm8O6CvvHv794cFIDQodzGPqqi3sYBEOqd9SNHS6faHCHDFhqUaxZdygIL0W81Y-v!b62!vyyjMPRiswirmVFkqZGz914wdOFFI9W4ECFqQp27AMYxUoNcw8NUQzRZgUvW4WikPCRauZCJ1uG2v07jNpov7lyPsXPz9--ufqyozjCPocGqYGvKfiqE71jdUH0-P3P97KQ!FembTpdpdOVeXH4omX7oU5qUOEFSZNiqJLFzGhBnUY7aL0yKk1iHI0Jx1cYo92saZncXiS2qZsHEuUpsY4Khd6-o1MuAlo2Jt6SVLZ5rp2Zc947fanX6kpN8uNukGnJ9dvLv6urR3JbDt3-4mMkInF!7oFkeIfzizPTJy!9zN9OQWc7Ppw-OBSPTYEN6SuMociGvh0XOfM!cFltwlIYTfgKjNSXwbYvFT5NF6sVb98nV463l8qz8LuLGMm0UJsVWxdIcWRHY6-t5BKJc55nsJQoBVJsB1Ky4MtAYwRyeNIBDDKmaBusRS2zZRka7bLdRfrXQuBbyiJNfWZIDxuUL-Tg6k-mO-Q231cs8FrsskJ6rJASdNGvDsJO4kzbmnvxiZqHUeBJOo_",
-      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt-uTf1opTURRKEoeBJh9lqoF9OKrEQrVoLG02QybibMzkxmZpOVYlFBC3pQ!LgJCnpR6lX!B0EPBcGLoF5ExA-8CJ46u9k0sbinYed93nl-z!uufodCrKF0odLCHYw4FiFaqLcosbN33p57NGUOcQ8gUQBQMBp2DarKUnKKxZsD-sq7h39!eDBSg0IH85i6ags7WIRD6rcUDZ1uX6gwR0xYqlFsGTcoSK!FvJXPr73-9r688syD0QqMYm6lhVLmxk!d-IEThVTPVqCABWnKNizDWAVKDTNPDdFMESZFr5uF4pBw0WomQqfbxhq9-0yaqH858v7Fz4-f!rm6MuM4gj6HhqkB76k4qlN9Y!XB9Pj9j7fyULxXJm263aVTVfmxeOKle2FO6hBhhUmToujSRUyoQR1Guyg9cmoNohzNSQeX2KNdrOlZHJ6ktikbxxKlqTGOyoWefiMTbgIa9qZeklS2ua5d2TNeu!3pV2rKzXKjbtDpyfWbi79ra0cy287dfiIjZGLxv25BpPiHM8szE-fv!UxfTgEnuz4cPrhUjw3BDamrzKGIBj4d1zlzf3DZbQJS2A24yozUlwE2L1U-jRdr1S9fp5eO95fKs7A7y5hJtBBbFVtXSHFkh6PvLaRSiXOepzAUaEUSbIfS8mBLAGNE8jgSAYxyJqhbLIVtMyXZmu1y3cV610LgG0piTX0mCI8b1O!kYKoP5jvkdh!XbPCabHKCuixQ0rQR707CTuKMW9q7sYlaB0mHJOs_",
-      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt-uSf1opTURRKEoeBJh9lqoF9OKrEQrVoLG02R23EyYnZnMzCYrxaKCFvSg-HETFPSi1HP!B0EPBcGLoF5ExA-8CJ6cTTZtWtzTsPM-7zy!531XvkMx0VC-VG3hDkYciwjNN1qU2Jl7by88mTRHuAeQKgAoGg17NqoqUnKKxZtD-tq7x39!eDBSh2IH84S6agu7WIwj6rcUjZzuQKQwR0xYqlFiGTcoyK7FnJUvb7z-9r6y!MKDQhUKmFtpodxz42du!MCJIqpnqlDEgjRlG5ZgtArl0MxRQzRThEnR72ahNCRcsJqJyOl2sLB!35OmajNH3r!0-enzP9eXpx1HMODQMLnBeyaJG1TfWnk0Nfbw4508FG!VZE13unRqKj-WTq26F2aljhBWmDQpiq9cxoQa1GG0i7Ijp9YgytGsdHCpPd7Fmp7H0WlqmzI8kSpNjXFULvTsGxl3E9CwP!OSZrKtde3qvrH63U-!MlNulut1G52e3by98Lu-dqxn27k7SGSMTCL-1y2IFf9wbml6!OKDn9nLGeBE14ejhxcbiSE4lLrGHIoI8dmkwZn7gytuE5DCbsA1ZqS-CrB1qfJpvFqrffk6tXhysFSehb29jJlE84lViXWFFMd2OPr-QiqVOud5CkOBViXBdigtD7YFMEokT2IRQIEzQd1iKWybGcn23i43XKz3LQS-oSTR1GeC8CSkficHUwMw3yG3B7hmndf0JieoywKlTRvz7gTsJs64pf0bm6p!S40k7A__"
-    ]
-  },
-  {
     "id": 271279,
     "publicado": "2026-12-01",
     "direccion": "Calle Seco, 8",
@@ -700,31 +646,6 @@
       "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!GpH600poIolAUPIkwey3Ui2lFF1YrVoLG02QybibMzkxmZpOVYlFBC3qw-HETFPSi1Kt!hKCHguBFUC8i4gdeBE!ObjZtWtzTsPM-7zy!531Xv0Mp1lC5FLRxFyOORYjmG21K7MzK2wuPJ80RXgBIFACUjIY9G1VVKTnF4s0hfe3do78!CjBSh1IX85i6agu7WIRD6rUVDZ3uQKgwR0xYqlFsGTfIT6!FnJUvbrz-9r66!LwAxQCKmFtpoZK58VI3nu9EIdUzAZSwIC3ZgSUYDaDSNHPUEM0UYVL0u1koDwkXrGYidLodrNm!z6SJ2syR9y9!fvLsz!XlacfhDzg0TG7wnomjBtW3Vh9OjT34eCcPpfDKpE13unRqKj-WT624F2alDhFWmLQoiq5cxoQa1GW0h9Ijp9YgytGsdHCJPd7Dmp7H4WlqW7J5IlGaGuOoXOjpNzLuJqBhf-olSWVb6zrBvrH63U-!UlNulut1G52e3ry98Lu-diyz7dwdJDJCJhb!6-ZHin84tzQ9fvH-z!TlFHCi58HRw4uN2BDclLrGHIpo4rNxgzP3B1fdJiCF3YBrzEh9FWDrUuXTeLlW-!J1avHkYKkKFvZmGTOJ5mOrYusKKY7scPT9hVQqcc7zFIYCDSTBdiitAmzzYZRIHkfChyJngrrFUti2UpLt2S43XKz3LPieoSTW1GOC8LhJvW4OpgZgnkPuDHDNOq!JJieoywIlLRvx3gTsJs64pf0bm6h!9mskwg__",
       "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt-uTf1opTURRKEoeBJh9lqoF9OKLqxWrASNp8lk3EyYnZnMzCYrxaKCFvTg901Q0ItSr!4Rgh4KghdBvYiIH3gRPHV2kzSxuKdh533eeX7P-65-h0KioXQhbOI2RhyLCC3UmpTY2Ttvzz2eMoe4B5AqACgYDbsGVWUpOcXizQF95d2jvz88GKlCoY15Ql21hR0sxhH1m4pGTrcvUpgjJizVKLGMGxRk12LeyhfXXn97X1557sFoCKOYW2mhlLvxMzd-4EQR1bMhFLAgDdmCZRgLoVQ389QQzRRhUnS7WSgOCRetZiJyum2s3r3Ppan6l6PXv!j5ybM!V1dmHEfQ59AwNeA9lcQ1qm-sPpwef!DxVi8U75XJmm536VRU71g8cde9MCd1hLDCpEFRfOkiJtSgNqMdlB05tQZRjuakg0vt0Q7W9CyOTlLbkPVjqdLUGEflQs--kQk3AQ17My9pJttc1wr3jFdvf!qVmXKz3KgbdHp6!ebi7-rakdy2c7efyBiZRPyvWxAr!uHM8szE-fs!s5czwMmOD4cPLtUSQ3Bd6gpzKKKOTyc1ztwfXHabgBR2A64wI!VlgM1L1ZvGy7XKl6!TS8f7S-VZ2J1nzCRaSKxKrCukOLbD0XcXUqnUOe-lMBRoKAm2Q2l5sCWAMSJ5EosARjkT1C2WwraRkWzNd7nmYr1nIfANJYmmPhOEJ3Xqt3tgqg!mO-RWH9ds8Jp8coK6LFDasDHvTMJO4oxb2r2xqVoH-HEkww__",
       "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks9rE0EUx19jUn-00poIolAUPIkwey3Ui2lFF1YrVoLG02QybibMzkxmZpOVYlFBC3pQqt4EBb0o9eofIeihIHgR1IuI-AMvgidnN5s2Le5p2HnfN9!P973V71CKNVQuBW3cxYhjEaL5RpsSO3Pv7YXHk-YILwAkCgBKRsOejaqqlJxi8eaQvvbu0d8fBRipQ6mLeUxdtYVdLMIh9dqKhk53IFSYIyYs1Si2jBvkp9dizsoXN15!e19dfl6AYgBFzK20UMnceKkbz3eikOqZAEpYkJbswBKMBlBpmjlqiGaKMCn63SyUh4QLVjMROt0O1uzfZ9JEbebI-5c!P3n25!rytOPwBxwaJjd4z8RRg-pbqw-nxh58vJOHUnhl0qY7XTo1lR!Lp1bcC7NShwgrTFoURVcuY0IN6jLaQ-mRU2sQ5WhWOrjEHu9hTc!j8DS1Ldk8kShNjXFULvT0Gxl3E9CwP!WSpLKtdZ1g31j97qdfqSk3y!W6jU5Pb95e-F1fO5bZdu4OEhkhE4v!dfMjxT-cW5oev3j!Z!pyCjjR8-Do4cVGbAhuSl1jDkU08dm4wZn7g6tuE5DCbsA1ZqS-CrB1qfJpvFyrffk6tXhysFQFC3uzjJlE87FVsXWFFEd2OPr-QiqVOOd5CkOBBpJgO5RWAbb5MEokjyPhQ5EzQd1iKWxbKcn2bJcbLtYVC75nKIk19ZggPG5Sr5uDqQGY55A7A1yzzmuyyQnqskBJy0a8NwG7iTNuaf!GJuof-nckxA__"
-    ]
-  },
-  {
-    "id": 274460,
-    "publicado": "2026-12-16",
-    "direccion": "Cstan San Vicente, 6",
-    "municipio": "Madrid",
-    "distrito": "Centro",
-    "planta": 3,
-    "precio": 1200,
-    "metros": 37,
-    "dormitorios": 1,
-    "aseos": 1,
-    "cee": "G",
-    "mascotas": false,
-    "amueblada": true,
-    "ascensor": false,
-    "calefacion": true,
-    "garaje": false,
-    "adaptada": false,
-    "piscina": false,
-    "porteria": false,
-    "trastero": false,
-    "imgs": [
-      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!EpH600poIolAUPIkwey3Ui2lFFqIVI0HjaTI7bibMzkxmZpOVYlFBC3pQ!LgJCnpR6tU!QtBDQfAiqBcR8QMvgidnk02TFvc07LzPO8!ved-171CMNZQvVtu4ixHHIkRLzTYldv7u2!OPZ8wRngdIFAAUjYY9o6qKlJxi8eaQvvru0d8fecg1oNjFPKau2sIuFuGQem1FQ6c7ECrMEROWahRbxg3y02uxaOWL66-!va-sPs9DoQoFzK20UO678VI3nu9EIdXzVShiQVqyAyswUYVyYBapIZopwqQYdLNQGhPWrGYidLodLBjc96WJ2syR9S99fvLsz7XVOcfhDzk0zIx4T8dRk-qbaw9nJx98vJ2Fkn9l0qY7XTp1lR1LtZx7YUHqEGGFSYui6PIlTKhBXUZ7KD1yag2iHC1IB5fY4z2s6TkcnqK2JYMTidLUGEflQk-!3JSbgIb9qZcklW2t61T3TTbufPqVmnKz3KgbdXp641btd2P9WN-2c3eQyAiZWPyvmx8p!uHsytzUhfs!05dTwOmeB0cPLzdjQ3AgdZ05FBHgM3GTM!cHV9wmIIXdgOvMSH0FYOtSZdN4uV7!8nV2-eRwqfIW9vYzZhItxVbF1hVSHNnx6AcLqVTinGcpjAValQTbsbTysM2HCSJ5HAkfCpwJ6hZLYdtKSbb3d7npYr1nwfcMJbGmHhOExwH1uhmYGoJ5DrkzxDUbvKY!OUFdFihp2Yj3pmE3ccYtHdzYRP0D608kPg__"
     ]
   },
   {
@@ -1880,31 +1801,6 @@
     ]
   },
   {
-    "id": 277650,
-    "publicado": "2026-11-24",
-    "modificado": "2026-11-25",
-    "direccion": "Calle Gando, 1",
-    "municipio": "Madrid",
-    "distrito": "Latina",
-    "planta": 5,
-    "precio": 848,
-    "metros": 70,
-    "dormitorios": 3,
-    "aseos": 1,
-    "mascotas": false,
-    "amueblada": false,
-    "ascensor": false,
-    "calefacion": false,
-    "garaje": false,
-    "adaptada": false,
-    "piscina": false,
-    "porteria": false,
-    "trastero": false,
-    "imgs": [
-      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rFDEYxt-Ou!WjldZdQRSKgicRMtdCvbityMBo1cqi6ymbibNZMkk2yeyOFIsKWtCD4sdNUNCLUq!-EYIeCoIXQb0UET!wIngysx!ttjinMHmfN8!ved-V71BMNZQvhU3cxohjEaP5epMSO3Pv3YUnk-YI9wAyBQBFo2HPRlVFSk6xeHtIX3v!-O8PD0ZqUGxjnlJXbWEXS3BM!aaisdMdiBXmiAlLNUot4wYF-bWYs!LljTffPlSWX3hQCKGAuZUWyl03fu7GD5wopnomhCIWpCFbsASjIZQjM0cN0UwRJkWvm4XSkHDBaiZip9vBot59V5qpzRz9!qUvT5!!ub487TiCAYeGyQ3e02lSp!rWyqOpsYef7vRD8V6bvOlOl05V9Y-ls2vuhVmpY4QVJg2KkiuXMaEGtRntoPzIqTWIcjQrHVxmj3ewpudxfIrahoxOZEpTYxyVCz3!RsbdBDTsz71kuWxrXSvcN1a7-!lXbsrNcr1uo9Ozm7cXftdWj3VtO3cHiUyQScX!ugWJ4h!PLU2PX3zwM385B5zo-HD08GI9NQRHUleZQxERPpPWOXN!cMVtAlLYDbjKjNRXAbYuVX8ar1ara1-nFk8OlsqzsLebMZNoPrUqta6Q4sQOR99bSKUy57yfwlCgoSTYDqXlwbYARonkaSICKHAmqFsshW0jJ9ne3eW6i!W-hcA3lKSa-kwQnkbUb!fB1ADMd8itAa5Z5zXdyQnqskBZwya8MwG7iTNuae!GZuofuMMlIg__"
-    ]
-  },
-  {
     "id": 277651,
     "publicado": "2026-11-24",
     "modificado": "2026-11-25",
@@ -2328,33 +2224,6 @@
     "trastero": false,
     "imgs": [
       "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!Gpn600poIolAUPIkwey3Ui2lFFlYrrQSNp8lk3EyYnZnMzCYrxaKCFvSg-HErKOhFqVf!CEEPBcGLoF5ExA-8CJ6c3WyatLinYed93nl-z!uuf4dirKF8KWjhDkYcixAt1FuU2Nl7by88njLHeAEgUQBQNBr2DaoqUnKKxZsj-tq7tb8!CjBSg2IH85i6agt7WIRD6rUUDZ3uUKgwR0xYqlFsGTfIT6!FvJUvbrz-9r6y-rwAowGMYm6lhXLmxkvdeL4ThVTPBlDEgjRlG1ZgLIByw8xTQzRThEnR62ahNCRcspqJ0Ol2sUbvPpMmaitH3r!0-cmzP9dXZxyH3-fQMDXgPRtHdapvrT-aHn!48U4eSuGVSZvudulUVX4sLa65F-akDhFWmDQpiq5cxoQa1GG0i9Ijp9YgytGcdHCJPdnFmp7H4Rlqm7JxKlGaGuOoXOjpNzLhJqDhYOolSWXb69rBgfHa3U-!UlNulpt1g05Pb95e-l3bOJHZdu4OExkhE4v!dfMjxT8srsxMXHzwM305BZzsenD86HI9NgQ3pK4yhyIa-Fxc58z9wRW3CUhhN-AqM1JfBdi-VPk0Xm5Uv3ydXj7dX6qChf1Zxkyihdiq2LpCiiM7HH1vIZVKnPM8haFAA0mwHUqrADt8GCOSx5HwYZQzQd1iKWybKcnObJfrLtb7FnzPUBJr6jFBeNygXicHU30wzyG3-7hmk9dkkxPUZYGSpo14dxL2Emfc0t6NTdQ!Iwgk2A__"
-    ]
-  },
-  {
-    "id": 277698,
-    "publicado": "2026-12-10",
-    "direccion": "Calle Sierra del Castillo, 6",
-    "municipio": "Madrid",
-    "distrito": "Puente de Vallecas",
-    "planta": 1,
-    "precio": 1190,
-    "metros": 65,
-    "dormitorios": 3,
-    "aseos": 1,
-    "cee": "E",
-    "mascotas": false,
-    "amueblada": false,
-    "ascensor": false,
-    "calefacion": true,
-    "garaje": false,
-    "adaptada": false,
-    "piscina": false,
-    "porteria": false,
-    "trastero": false,
-    "imgs": [
-      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt-uSf1opTURRKEoeBJh9lqoF9OKLEQrrQSNp8lk3EyYnZnMzCYrxaKCFvSg-HETFPSi1KvgvyDooSB4EdSLiPiBF8GTs5tNmxb3NOy8zzvP73nf1e9QjDWUL1TbuIsRxyJE8402JXbmzttzjybNEe4BJAoAikbDno2qipScYvHmkL7y7uHfHx6M1KHYxTymrtrCLhbhkPptRUOnOxAqzBETlmoUW8YNCtJrMWfl82uvv72vrDzzoFCFAuZWWihnbvzUjR84UUj1TBWKWJCW7MAyjFah3DRz1BDNFGFS9LtZKA0JF61mInS6HazZv8-kidrMkfcvfX789M!VlWnHEQw4NExu8J6OowbVN1YfTI3d!3grD8V7adKmO106NZUfSwuv3AuzUocIK0xaFEWXLmJCDeoy2kPpkVNrEOVoVjq4xB7vYU3P4vAUtS3ZPJEoTY1xVC709BsZdxPQsD!1kqSyrXWd6r6x-u1Pv1JTbpbrdRudnly!ufi7vnYss-3cHSQyQiYW!-sWRIp!WFieHj9!72f6cgo40fPh6OGlRmwIbkpdYw5FNPGZuMGZ-4MrbhOQwm7ANWakvgywdanyabxYq335OrV0crBUnoW9WcZMovnYqti6QoojOxx9fyGVSpzzPIWhQKuSYDuUlgfbAhglkseRCKDAmaBusRS2rZRke7bLDRfrXQuBbyiJNfWZIDxuUr-bg6kBmO-QOwNcs85rsskJ6rJASctGvDcBu4kzbmn!xibqH122JPU_",
-      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt-uSf1opTURRKEoeBJh9lqoF9OKLEQrrQSNp8lk3EyYnZnMzCYrxaKCFvSg-HETFPSi1KsH!wRBDwXBi6BeRMQPvAienN1s2rS4p2Hnfd55fs!7rn6HYqyhfKHaxl2MOBYhmm-0KbEzd96eezRpjnAPIFEAUDQa9mxUVaTkFIs3h!SVdw!!!vBgpA7FLuYxddUWdrEIh9RvKxo63YFQYY6YsFSj2DJuUJBeizkrn197!e19ZeWZB4UqFDC30kI5c-OnbvzAiUKqZ6pQxIK0ZAeWYbQK5aaZo4ZopgiTot!NQmlIuGg1E6HT7WDN!n0mTdRmjrx!6fPjp3-urkw7jmDAoWFyg!d0HDWovrH6YGrs!sdbeSjeS5M23enSqan8WFp45V6YlTpEWGHSoii6dBETalCX0R5Kj5xagyhHs9LBJfZ4D2t6FoenqG3J5olEaWqMo3Khp9!IuJuAhv2plySVba3rVPeN1W9!-pWacrNcr9vo9OT6zcXf9bVjmW3n7iCRETKx-F-3IFL8w8Ly9Pj5ez!Tl1PAiZ4PRw8vNWJDcFPqGnMooonPxA3O3B9ccZuAFHYDrjEj9WWArUuVT-PFWu3L16mlk4Ol8izszTJmEs3HVsXWFVIc2eHo-wupVOKc5ykMBVqVBNuhtDzYFsAokTyORAAFzgR1i6WwbaUk27NdbrhY71oIfENJrKnPBOFxk!rdHEwNwHyH3BngmnVek01OUJcFSlo24r0J2E2ccUv7NzZR!wBfvCT2",
-      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt-uSf1opTURRKEoeBJh9lqoF9OKLEQrrQSNp8lk3EyYnZnMzCYrxaKCFvSg-HETFPSi1KsX!wNBDwXBi6BeRMQPvAienN1s2rS4p2Hnfd55fs!7rn6HYqyhfKHaxl2MOBYhmm-0KbEzd96eezRpjnAPIFEAUDQa9mxUVaTkFIs3h!SVdw!!!vBgpA7FLuYxddUWdrEIh9RvKxo63YFQYY6YsFSj2DJuUJBeizkrn197!e19ZeWZB4UqFDC30kI5c-OnbvzAiUKqZ6pQxIK0ZAeWYbQK5aaZo4ZopgiTot!NQmlIuGg1E6HT7WDN!n0mTdRmjrx!6fPjp3-urkw7jmDAoWFyg!d0HDWovrH6YGrs!sdbeSjeS5M23enSqan8WFp45V6YlTpEWGHSoii6dBETalCX0R5Kj5xagyhHs9LBJfZ4D2t6FoenqG3J5olEaWqMo3Khp9!IuJuAhv2plySVba3rVPeN1W9!-pWacrNcr9vo9OT6zcXf9bVjmW3n7iCRETKx-F-3IFL8w8Ly9Pj5ez!Tl1PAiZ4PRw8vNWJDcFPqGnMooonPxA3O3B9ccZuAFHYDrjEj9WWArUuVT-PFWu3L16mlk4Ol8izszTJmEs3HVsXWFVIc2eHo-wupVOKc5ykMBVqVBNuhtDzYFsAokTyORAAFzgR1i6WwbaUk27NdbrhY71oIfENJrKnPBOFxk!rdHEwNwHyH3BngmnVek01OUJcFSlo24r0J2E2ccUv7NzZR!wBhwiT3"
     ]
   },
   {

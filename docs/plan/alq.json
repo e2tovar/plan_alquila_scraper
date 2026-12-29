@@ -2746,5 +2746,28 @@
     "imgs": [
       "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!Gpn600poIolAUPIkwey3Ui2lFFlYrRoLG02R23EyYnZnMzCYrxaJCLehB8eMmKOhFqVf!CEEPBcGLoF5ExA-8CJ6c3SRNLO5p2Hmfd57f877r36CYaChfDFq4gxHHIkJLjRYldv7Om!OPZswRXgBIFQAUjYY9w6qKlJxi8fqQvvr24Z!vBRirQ7GDeUJdtYVdLMYR9VqKRk53IFKYIyYs1SixjBvkZ9di0crn1199fVdZe1aA8QDGMbfSQjl342VuPN-JIqrnAyhiQZqyDSswEUA5NIvUEM0UYVL0ulkojQirVjMROd0OFvbuc2mq!uXo9y99evz097W1OcfhDzg0zAx5Tydxg-ob6w9mJ-9!uNUPpfDSZE13unRqqn8sVVfdCwtSRwgrTJoUxZcvYUIN6jDaRdmRU2sQ5WhBOrjUHu9iTc!h6BS1TRmeSJWmxjgqF3r2jU25CWjYn3lJM9nWunawb7J---PPzJSb5WbdsNOT1ZvVX!WNY7lt5-4gkTEyifhfNz9W!P3ZlbmpC!d-ZC9ngNNdD44eXm4khuBQ6hpzKCLEZ5IGZ-4PrrhNQAq7AdeYkfoKwNal6k!jxUbt85fZ5ZODpSpY2JtnzCRaSqxKrCukOLaj0fcWUqnUOe-nMBJoIAm2I2kVYJsPE0TyJBY-jHMmqFsshW0zI9me73LDxXrXgu8ZShJNPSYIT0LqdfpgagDmOeT2ANds8pp8coK6LFDatDHvTsNu4oxb2ruxqfoL9nYkwg__"
     ]
+  },
+  {
+    "id": 277740,
+    "publicado": "2026-12-29",
+    "direccion": "Calle Virgen del Coro, 16",
+    "municipio": "Madrid",
+    "distrito": "Ciudad Lineal",
+    "planta": 4,
+    "precio": 1650,
+    "metros": 44,
+    "dormitorios": 2,
+    "aseos": 1,
+    "cee": "E",
+    "mascotas": false,
+    "amueblada": true,
+    "ascensor": true,
+    "calefacion": true,
+    "garaje": false,
+    "adaptada": false,
+    "piscina": false,
+    "porteria": true,
+    "trastero": false,
+    "imgs": []
   }
 ]

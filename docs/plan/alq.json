@@ -542,6 +542,31 @@
     ]
   },
   {
+    "id": 273685,
+    "publicado": "2026-12-30",
+    "direccion": "Calle Pan y Toros, 33",
+    "municipio": "Madrid",
+    "distrito": "Villaverde",
+    "planta": 2,
+    "precio": 1100,
+    "metros": 73,
+    "dormitorios": 4,
+    "aseos": 2,
+    "cee": "E",
+    "mascotas": false,
+    "amueblada": false,
+    "ascensor": true,
+    "calefacion": true,
+    "garaje": false,
+    "adaptada": false,
+    "piscina": false,
+    "porteria": false,
+    "trastero": false,
+    "imgs": [
+      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt-uSf1opTURRKEoeBJh9lqoF9OKLEQrRoLG02R23EyYnZnMzCYrxaKCFvSg-HETFPSi1Ksn!wJBDwXBi6BeRMQPvAienE02bSzuadh5n3ee3!O-q9-gmGgon6-2cRcjjkWEFpttSuzc7TdnH06bQ9wDSBUAFI2GXRtVFSk5xeL1AX357YM!3z0Ya0Cxi3lCXbWFHSzGEfXbikZOty9SmCMmLNUosYwbFGTXYsHKZ1dffX1XWXnqQaEKBcyttFDuu!EzN37gRBHVc1UoYkFasgPLMF6FcmgWqCGaKcKkGHSzUBoR1qxmInK6bSwc3PelqfqXI-9f-vToye8rK7OOIxhyaJje4D2ZxE2qr6!en5m49-FmHor3wmRNt7t06io!lmov3QvzUkcIK0xaFMUXL2BCDeoy2kPZkVNrEOVoXjq41B7tYU3P4OgEtS0ZHkuVpsY4Khd69o1Nuglo2Jt5STPZ5rpOdc9E49bHn5kpN8v1uo1Oj6!dqP1qrB3p23bu9hMZI5OI!3ULYsXfn16enTx390f2cgY41fPh8MGlZmIIDqWuM4ciQnwqaXLm!uCK2wSksBtwnRmpLwFsXqp8Gs!X6p-!zCwdHy6VZ2F3P2Mm0WJiVWJdIcWxHY1-sJBKpc55nsJIoFVJsB1Jy4MtAYwTyZNYBFDgTFC3WArbVkaytb!LTRfrHQuBbyhJNPWZIDwJqd!NwdQQzHfInSGuWec1!ckJ6rJAacvGvDcFO4kzbungxqbqL2XPJPk_"
+    ]
+  },
+  {
     "id": 273840,
     "publicado": "2026-11-24",
     "direccion": "Calle Rocigalgo, 3",
@@ -1109,32 +1134,6 @@
     "trastero": false,
     "imgs": [
       "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!GpH600poIolAUPIkwey3Ui2lFFlYjVoLG02R23EyYnZnMzCYrxaKCFvSg-HETFPSiVLz5Rwh6KAheBPUiIn7gRfDkbLJpY3FPw877vPP8nvdd!QalREPlfNDGXYw4FhGqNduU2Lnbb84-nDaHeAEgVQBQMhp2bVRVpeQUi9cH9OW3D!58L8BYA0pdzBPqqi3sYDGOqNdWNHK6fZHCHDFhqUaJZdwgP7sWC1Y-u!rq67vqytMCFAMoYm6lhUrfjZe58XwniqieC6CEBWnJDizDeACV0CxQQzRThEkx6GahPCJctJqJyOm2sXBw35em6l-OvH!506Mnv6-szDoOf8ihYXqD92QSN6m-vnp!ZuLeh5t5KIWXJmu63aVTV!mxXHvhXpiXOkJYYdKiKL54ARNqUJfRHsqOnFqDKEfz0sGl9mgPa3oGRyeobcnwWKo0NcZRudCzb2zSTUDD3sxLmsk213WCPRONWx9!ZqbcLNfrNjo9vnZj8Vdj7UjftnO3n8gYmUT8r5sfK!7-9PLs5Lm7P7KXM8CpngeHDy41E0NwKHWdORQR4lNJkzP3B1fdJiCF3YDrzEh9CWDzUuXTeL5W!!xlZun4cKkKFnb3M2YS1RKrEusKKY7taPSDhVQqdc7zFEYCDSTBdiStAmzxYZxInsTChyJngrrFUti2MpKt!V1uuljvWPA9Q0miqccE4UlIvW4OpoZgnkPuDHHNOq!pT05QlwVKWzbmvSnYSZxxSwc3NlV!AUNlJOg_"
-    ]
-  },
-  {
-    "id": 277531,
-    "publicado": "2026-10-14",
-    "modificado": "2026-10-14",
-    "direccion": "Calle Esperanza Schez. Carrasco, 61",
-    "municipio": "Madrid",
-    "distrito": "Tetu\u00e1n",
-    "planta": 1,
-    "precio": 1390,
-    "metros": 64,
-    "dormitorios": 2,
-    "aseos": 2,
-    "cee": "F",
-    "mascotas": false,
-    "amueblada": true,
-    "ascensor": true,
-    "calefacion": true,
-    "garaje": false,
-    "adaptada": false,
-    "piscina": false,
-    "porteria": false,
-    "trastero": false,
-    "imgs": [
-      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rFDEYxt-Ou!WjldZdQRSKgicRMtdCvbityMDoipVF6ymbibNZMkk2yeyOFIsKWtCD4sdNUNCLUq!-EYIeCoIXQb0UET!wIngysx!dtTinMHmfN8!ved-1b1BMNZQvhk3cxohjEaNqvUmJnbv79vzjaXOEewCZAoCi0bBnWFWRklMs3hzSV989-vPdg7ElKLYxT6mrtrCLJTimflPR2OkOxApzxISlGqWWcYOC!FosWPni-uuv7yurzz0ohFDA3EoL5a4bP3fjB04UUz0XQhEL0pAtWIHxEMqRWaCGaKYIk6LXzUJpRLhoNROx0-1gUe--K83Uvxz9!qXPT579vrY66ziCAYeG6SHv6TSpU31z7eHMxIOPt!uheK9M3nSnS6em-sdSdcO9MC91jLDCpEFRcvkSJtSgNqMdlB85tQZRjualg8vs8Q7W9ByOT1HbkNGJTGlqjKNyoeff2KSbgIb9uZcsl22ta4X7JpbufPqZm3Kz3Kwbdnp649bir6X1Y13bzt1BIhNkUvG!bkGi-IezK7OTF-7!yF!OAac6Phw9vFxPDcGR1DXmUESEz6R1ztwfXHGbgBR2A64xI!UVgK1L1Z!Gy!XaxpeZ5ZODpfIs7O1mzCSqplal1hVSnNjR6HsLqVTmnPdTGAk0lATbkbQ82BbAOJE8TUQABc4EdYulsG3kJNu7u1x3sd6zEPiGklRTnwnC04j67T6YGoD5Drk1wDWbvKY7OUFdFihr2IR3pmA3ccYt7d3YTP0FtLUlIA__"
     ]
   },
   {
@@ -2448,31 +2447,6 @@
     ]
   },
   {
-    "id": 277726,
-    "publicado": "2026-12-21",
-    "direccion": "Plaza Rendici\u00f3n de Breda, 9",
-    "municipio": "Madrid",
-    "distrito": "Carabanchel",
-    "planta": 5,
-    "precio": 1280,
-    "metros": 55.04,
-    "dormitorios": 3,
-    "aseos": 1,
-    "cee": "E",
-    "mascotas": true,
-    "amueblada": true,
-    "ascensor": true,
-    "calefacion": true,
-    "garaje": false,
-    "adaptada": false,
-    "piscina": false,
-    "porteria": false,
-    "trastero": false,
-    "imgs": [
-      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!GpH600poIolAUPIkwey3Ui2lFFlcrRoLG02QybibMzkxmZpOVYlFBC3pQ!LgJCnpR6tU!QtBDQfAiqBcR8QMvgidnN5s2Fvc07LzPO8!ved!Vb1CKNVQuBB3cw4hjEaLFZocSO3fnzblH0-YQLwAkCgBKRsOujaqqlJxi8fqAvvL24Z!vBRhrQKmHeUxdtYUdLMIh9TqKhk63L1SYIyYs1Si2jBvkp9diwcrn1159fVddeVaAYgBFzK20UMnceKkbz3eikOq5AEpYkLbswjKMB1BpmQVqiGaKMCkG3SyUR4Q1q5kInW4baw3uM2mi!uXI-5c!PX76--rKrOPwhxwapjd4T8VRk-obqw9mJu5!uJWHUnhp0qbbXTp1lR!LtRPuhXmpQ4QVJm2KoksXMaEG9Rjto!TIqTWIcjQvHVxij!axpmdxeJLatmwdS5SmxjgqF3r6jU26CWjYm3pJUtnmum6wZ6Jx--PP1JSb5XrdRqcn12!WfjXWjmS2nbv9REbIxOJ!3fxI8fdnlmcnz9!7kb6cAk71PTh8cKkZG4JbUteZQxEtfDpucub-4KrbBKSwG3CdGakvA2xeqnwaL9bqn7!MLB0fLlXBwu4sYybRYmxVbF0hxZEdjX6wkEolznmewkiggSTYjqRVgC0-jBPJ40j4UORMULdYCtt2SrI12-Wmi!WuBd8zlMSaekwQHreo18vB1BDMc8jdIa5Z5zXZ5AR1WaCkbSPen4KdxBm3dHBjE!UXgRokiA__"
-    ]
-  },
-  {
     "id": 277727,
     "publicado": "2026-12-21",
     "direccion": "Calle Caramanta, 4",
@@ -2521,6 +2495,29 @@
     "imgs": [
       "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!GpH600poIolAUPIkwey3Ui2lFFlYrRoLW02R23EyYnZnMzCYrxaKCFvSg-HETFPSi1Kt!hKCHguBFUC8i4gdeBE!ObpImLe5p2Hmfd57f875r36GUaKhcDFq4gxHHIkKLjRYldu7u2!OPp80RXgBIFQCUjIY9w6qqlJxi8eaQvvru0d8fBRhbglIH84S6agu7WIwj6rUUjZzuQKQwR0xYqlFiGTfIz67FgpUvrr!-9r66-rwAxQCKmFtpoZK78TI3nu9EEdVzAZSwIE3ZhhUYD6ASmgVqiGaKMCl63SyUR4Q1q5mInG4HC3v3uTRVmzn6!cufnzz7c2111nH4Aw4N00Pe00ncoPrm2sOZiQcfb!dDKbwyWdOdLp266h!LNd-9MC91hLDCpElRfPkSJtSgDqNdlB05tQZRjualg0vt8S7W9ByOTlHblOGJVGlqjKNyoWff2KSbgIb9mZc0k22tawf7JpbufPqVmXKz3Kgbdnp641bt99L6sdy2c3eQyBiZRPyvmx8r!uHsyuzkhfs!s5czwKmuB0cPLzcSQ3AodZ05FBHiM0mDM!cHV90mIIXdgOvMSH0FYOtS9afxcr3-5evM8snBUhUs7M0zZhItJlYl1hVSHNvR6HsLqVTqnPdTGAk0kATbkbQKsM2HcSJ5EgsfipwJ6hZLYdvMSLbnu9xwsd6z4HuGkkRTjwnCk5B6nT6YGoB5Drk9wDUbvCafnKAuC5Q2bcy7U7CbOOOW9m5sqv4BfQ4khg__"
     ]
+  },
+  {
+    "id": 277729,
+    "publicado": "2026-12-30",
+    "direccion": "Calle Pablo Luna, 10",
+    "municipio": "Madrid",
+    "distrito": "Chamart\u00edn",
+    "planta": 2,
+    "precio": 1900,
+    "metros": 54,
+    "dormitorios": 2,
+    "aseos": 1,
+    "cee": "E",
+    "mascotas": false,
+    "amueblada": false,
+    "ascensor": true,
+    "calefacion": true,
+    "garaje": false,
+    "adaptada": false,
+    "piscina": false,
+    "porteria": false,
+    "trastero": false,
+    "imgs": []
   },
   {
     "id": 277730,
@@ -2645,31 +2642,6 @@
     ]
   },
   {
-    "id": 277735,
-    "publicado": "2026-12-22",
-    "direccion": "Calle Cidra, 2",
-    "municipio": "Madrid",
-    "distrito": "Ciudad Lineal",
-    "planta": 2,
-    "precio": 1200,
-    "metros": 63,
-    "dormitorios": 2,
-    "aseos": 1,
-    "cee": "F",
-    "mascotas": false,
-    "amueblada": true,
-    "ascensor": true,
-    "calefacion": true,
-    "garaje": false,
-    "adaptada": false,
-    "piscina": false,
-    "porteria": false,
-    "trastero": false,
-    "imgs": [
-      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!GpH600poIolAUPIkwey3Ui2lFFlYrRoLW02R23EyYnZnMzCYrxaKCFvSg-HETFPSi1Kt!hKCHguBFUC8i4gdeBE!ObpImLe5p2Hmfd57f875r36GUaKhcDFq4gxHHIkKLjRYldu7u2!OPp80RXgBIFQCUjIY9w6qqlJxi8eaQvvru0d8fBRhbglIH84S6agu7WIwj6rUUjZzuQKQwR0xYqlFiGTfIz67FgpUvrr!-9r66-rwAxQCKmFtpoZK78TI3nu9EEdVzAZSwIE3ZhhUYD6ASmgVqiGaKMCl63SyUR4Q1q5mInG4HC3v3uTRVmzn6!cufnzz7c2111nH4Aw4N00Pe00ncoPrm2sOZiQcfb!dDKbwyWdOdLp266h!LNe1emJc6Qlhh0qQovnwJE2pQh9Euyo6cWoMoR!PSwaX2eBdreg5Hp6htyvBEqjQ1xlG50LNvbNJNQMP-zEuaybbWtYN9E0t3Pv3KTLlZbtQNOz29cav2e2n9WG7buTtIZIxMIv7XzY8V!3B2ZXbywv2f2csZ4FTXg6OHlxuJITiUus4cigjxmaTBmfuDq24TkMJuwHVmpL4CsHWp-tN4uV7!8nVm-eRgqQoW9uYZM4kWE6sS6wopju1o9L2FVCp1zvspjAQaSILtSFoF2ObDOJE8iYUPRc4EdYulsG1mJNvzXW64WO9Z8D1DSaKpxwThSUi9Th9MDcA8h9we4JoNXpNPTlCXBUqbNubdKdhNnHFLezc2Vf8A0AQkrw__"
-    ]
-  },
-  {
     "id": 277737,
     "publicado": "2026-12-23",
     "direccion": "Calle Bustillo del Oro, 12",
@@ -2742,6 +2714,30 @@
     "trastero": false,
     "imgs": [
       "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!GpH600poIolAUPIkwey3Ui2lFFlYrRoLG02R23EyYnZnMzCYrxaKCFvSg-HETFPSi1qt!hKCHguBFUC8i4gdeBE!OJps2Fvc07LzPO8!ved!Vb1BKNFTOB23cxYhjEaHFZpsSO3f7zdmH0-YQLwCkCgBKRsOujaqqlJxi8fqAvvz2wZ!vBRhrQKmLeUJdtYUdLMYR9dqKRk63L1KYIyYs1SixjBvkZ9diwcpnV199fVddeVqAYgBFzK20UOm78TI3nu9EEdVzAZSwIC3ZgWUYD6ASmgVqiGaKMCkG3SyUR4Q1q5mInG4bCwf3fWmq!uXI-5c!PXry-8rKrOPwhxwapjd4TyZxk-rrq!dnJu59uJmHUnhpsqbbXTp1lR!LtefuhXmpI4QVJi2K4osXMKEGdRntoezIqTWIcjQvHVxqj!awpmdwdILalgyPpUpTYxyVCz37xibdBDTszbykmWxzXSfYM9G49fFnZsrNcr1uo9PjazdqvxprR!q2nbv9RMbIJOJ!3fxY8fenl2cnz939kb2cAU71PDh8cKmZGIJDqevMoYgQn0qanLk!uOo2ASnsBlxnRupLAJuXKp!Gi7X65y8zS8eHS1WwsLufMZNoMbEqsa6Q4tiORj9YSKVS5zxPYSTQQBJsR9IqwBYfxonkSSx8KHImqFsshW0rI9na3-Wmi!WOBd8zlCSaekwQnoTU6-ZgagjmOeTOENes85r-5AR1WaC0ZWPem4KdxBm3dHBjU!UXQ2kk6A__"
+    ]
+  },
+  {
+    "id": 277742,
+    "publicado": "2026-12-30",
+    "direccion": "Avda Donostiarra, 22",
+    "municipio": "Madrid",
+    "distrito": "Ciudad Lineal",
+    "planta": 9,
+    "precio": 1050,
+    "metros": 35.56,
+    "dormitorios": 2,
+    "aseos": 1,
+    "mascotas": false,
+    "amueblada": false,
+    "ascensor": true,
+    "calefacion": true,
+    "garaje": false,
+    "adaptada": true,
+    "piscina": false,
+    "porteria": true,
+    "trastero": false,
+    "imgs": [
+      "https://gestiona.comunidad.madrid/gpal_inter/rfRes/org.richfaces.resource.MediaOutputResource.jsf?do=eAFtks1rE0EYxt!GpH600poIolAUPIkwey3Ui2lFFlYrRoLG02QybibMzkxmZpOVYlFBC3pQ!LgJCnpR4tU!QtBDQfAiqBcR8QMvgidnN0mTFvc07LzPO8!ved!edyjEGkoXgxbuYMSxCNFyvUWJXbj79vzjWXOE5wASBQAFo2HPqKosJadYvDmkr7579PdHDiZqUOhgHlNXbWEXi3BIvZaiodMdCBXmiAlLNYot4wb56bVYsvLF9dff3pfXnucgH0AecystlDI3XurG850opHohgAIWpCnbsAqTAZQaZokaopkiTIp-NwvFMWHFaiZCp9vBGv37TJqozRyD!sXPT579ubY27zj8IYeG2RHv6TiqU32z93Bu6sHH24NQcq9M2nSnS6eqBsdipedeWJQ6RFhh0qQounwJE2pQh9EuSo-cWoMoR4vSwSX2eBdreg6Hp6htysaJRGlqjKNyoaffxLSbgIb9qZcklW2tawf7pmp3Pv1KTblZbtSNOj29cavyu7Z-LLPt3B0kMkImFv!r5keKfzi7Oj994f7P9OUUcKbrwdHDK!XYENyQusocimjgM3GdM!cHl90mIIXdgKvMSH0FYOtSDabxcr365evcysnhUuUs7M0yZhItx1bF1hVSHNnx6PsLqVTinA9SGAs0kATbsbRysM2HSSJ5HAkf8pwJ6hZLYdtMSbZnu1x3sd6z4HuGklhTjwnC4wb1OgMwNQTzHHJ7iGs2eE02OUFdFihp2oh3Z2A3ccYt7d!YRP0DRW8k6Q__"
     ]
   }
 ]

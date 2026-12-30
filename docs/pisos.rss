@@ -5,7 +5,7 @@
 		<link>https://s-nt-s.github.io/plan-alquila-sia/pisos.rss</link>
 		<description>Lista de pisos del Plan Alquila y el Plan Sia</description>
 		<language>es-ES</language>
-		<lastBuildDate>Wed, 30 Dec 2026 11:28:35 GMT</lastBuildDate>
+		<lastBuildDate>Wed, 30 Dec 2026 18:52:31 GMT</lastBuildDate>
 		<generator>rfeed v1.1.1</generator>
 		<docs>https://github.com/svpino/rfeed/blob/master/README.md</docs>
 		<item>
@@ -249,6 +249,14 @@
 			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/273069?2026-09-24</guid>
 		</item>
 		<item>
+			<title>1100€ Villaverde</title>
+			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/273685</link>
+			<description>C/ Pan y Toros, 33,&lt;br/&gt;2º con ascensor,&lt;br/&gt;73m², 4 🛏,&lt;br/&gt;2 🛀, 1 📷.&lt;br/&gt;alq/273685</description>
+			<pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+			<category>Villaverde</category>
+			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/273685?2026-12-30</guid>
+		</item>
+		<item>
 			<title>950€ Casarrubuelos</title>
 			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/273840</link>
 			<description>C/ Rocigalgo, 3,&lt;br/&gt;1º con ascensor,&lt;br/&gt;81m², 3 🛏,&lt;br/&gt;2 🛀, 3 📷.&lt;br/&gt;alq/273840</description>
@@ -423,14 +431,6 @@
 			<pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
 			<category>Hortaleza</category>
 			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277528?2026-10-09</guid>
-		</item>
-		<item>
-			<title>1390€ Tetuán</title>
-			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277531</link>
-			<description>C/ Esperanza Schez. Carrasco, 61,&lt;br/&gt;1º con ascensor,&lt;br/&gt;64m², 2 🛏,&lt;br/&gt;2 🛀, 1 📷.&lt;br/&gt;alq/277531</description>
-			<pubDate>Wed, 14 Oct 2026 00:00:00 GMT</pubDate>
-			<category>Tetuán</category>
-			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277531?2026-10-14</guid>
 		</item>
 		<item>
 			<title>1200€ Retiro</title>
@@ -849,14 +849,6 @@
 			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277725?2026-12-18</guid>
 		</item>
 		<item>
-			<title>1280€ Carabanchel</title>
-			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277726</link>
-			<description>Pl. Rendición de Breda, 9,&lt;br/&gt;5º con ascensor,&lt;br/&gt;55m², 3 🛏,&lt;br/&gt;1 🛀, 1 📷.&lt;br/&gt;alq/277726</description>
-			<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-			<category>Carabanchel</category>
-			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277726?2026-12-21</guid>
-		</item>
-		<item>
 			<title>1500€ Hortaleza</title>
 			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277727</link>
 			<description>C/ Caramanta, 4,&lt;br/&gt;1º sin ascensor,&lt;br/&gt;86m², 4 🛏,&lt;br/&gt;2 🛀, 1 📷.&lt;br/&gt;alq/277727</description>
@@ -871,6 +863,14 @@
 			<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
 			<category>Puente de Vallecas</category>
 			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277728?2026-12-21</guid>
+		</item>
+		<item>
+			<title>1900€ Chamartín</title>
+			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277729</link>
+			<description>C/ Pablo Luna, 10,&lt;br/&gt;2º con ascensor,&lt;br/&gt;54m², 2 🛏,&lt;br/&gt;1 🛀, 0 📷.&lt;br/&gt;alq/277729</description>
+			<pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+			<category>Chamartín</category>
+			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277729?2026-12-30</guid>
 		</item>
 		<item>
 			<title>1400€ Centro</title>
@@ -913,14 +913,6 @@
 			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277734?2026-12-22</guid>
 		</item>
 		<item>
-			<title>1200€ Ciudad Lineal</title>
-			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277735</link>
-			<description>C/ Cidra, 2,&lt;br/&gt;2º con ascensor,&lt;br/&gt;63m², 2 🛏,&lt;br/&gt;1 🛀, 1 📷.&lt;br/&gt;alq/277735</description>
-			<pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-			<category>Ciudad Lineal</category>
-			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277735?2026-12-22</guid>
-		</item>
-		<item>
 			<title>1500€ Tetuán</title>
 			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277737</link>
 			<description>C/ Bustillo del Oro, 12,&lt;br/&gt;3º con ascensor,&lt;br/&gt;80m², 2 🛏,&lt;br/&gt;1 🛀, 1 📷.&lt;br/&gt;alq/277737</description>
@@ -943,6 +935,14 @@
 			<pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
 			<category>Moncloa-Aravaca</category>
 			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277741?2026-12-30</guid>
+		</item>
+		<item>
+			<title>1050€ Ciudad Lineal</title>
+			<link>https://s-nt-s.github.io/plan-alquila-sia/alq/277742</link>
+			<description>Av. Donostiarra, 22,&lt;br/&gt;9º con ascensor,&lt;br/&gt;36m², 2 🛏,&lt;br/&gt;1 🛀, 1 📷.&lt;br/&gt;alq/277742</description>
+			<pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+			<category>Ciudad Lineal</category>
+			<guid isPermaLink="true">https://s-nt-s.github.io/plan-alquila-sia/alq/277742?2026-12-30</guid>
 		</item>
 	</channel>
 </rss>
